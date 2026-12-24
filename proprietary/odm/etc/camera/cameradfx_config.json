@@ -1,0 +1,40 @@
+{
+    "SENSORNAME_ROLEID_MAP":[
+        {
+            "sensorName": "ruyi_sunny_ovx8000_wide",
+            "roleID": 0
+        },
+        {
+            "sensorName": "ruyi_sunny_ovx8000_p24c128f_wide_eeprom",
+            "roleID": 0
+        },
+        {
+            "sensorName": "ruyi_sunny_ovx8000_gt9764ber_wide_actuator",
+            "roleID": 0
+        },
+        {
+            "sensorName": "ruyi_sunny_ov32b40_front",
+            "roleID":1
+        },
+        {
+            "sensorName": "ruyi_sunny_ov32b_p24c64f_front_eeprom",
+            "roleID":1
+        },
+        {
+            "sensorName": "ruyi_ofilm_ov60a40_tele",
+            "roleID": 20
+        },
+        {
+            "sensorName": "ruyi_ofilm_ov60a40_bl24sa128b_tele_eeprom",
+            "roleID": 20
+        },
+        {
+            "sensorName": "ruyi_ofilm_ov60a40_gt9764v_tele_actuator",
+            "roleID": 20
+        }
+    ],
+    "TOMBSTONE_FUNCTION":{
+        "isEnable": true,
+        "fileNumber": 20
+    }
+}

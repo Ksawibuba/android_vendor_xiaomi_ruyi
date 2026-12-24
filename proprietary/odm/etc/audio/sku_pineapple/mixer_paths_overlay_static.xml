@@ -1,0 +1,717 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!-- Be careful to write the static overlay xml                             -->
+<!-- 1. do not create the new path name here, the new path name should      -->
+<!--    be created in common mixer path xml                                 -->
+<!-- 2. the new path name should not contain the nested path, and should be -->
+<!--    defined follow after default ctrl                                   -->
+<!-- 3. the default ctl here will override that in common mixer path xml    -->
+<!-- 4. the first level path will replace the path in common mixer path xml -->
+<!-- 5. the max nested path can't exceed 10                                 -->
+
+<mixer>
+    <ctl name="HPHL Volume" value="2" />
+    <ctl name="HPHR Volume" value="2" />
+    <ctl name="TX_DEC0 Volume" value="84" />
+    <ctl name="TX_DEC1 Volume" value="84" />
+    <ctl name="TX_DEC2 Volume" value="84" />
+    <ctl name="TX_DEC3 Volume" value="84" />
+    <ctl name="TX_DEC4 Volume" value="84" />
+    <ctl name="ADC1 Volume" value="6" />
+    <ctl name="ADC2 Volume" value="6" />
+    <ctl name="ADC3 Volume" value="6" />
+    <ctl name="ADC4 Volume" value="6" />
+
+    <!-- swr haptic contorls begin-->
+    <ctl name="SWR DAC_Port Switch" value="1" />
+    <!-- swr haptic controls end -->
+
+    <!-- add new cirrus CS35L43 controls  -->
+    <ctl name="TF DSP1 Firmware" value="Protection" />
+    <ctl name="TF DSP1 Preload Switch" value="1" />
+    <ctl name="TF PCM Source" value="None" />
+    <ctl name="TF ASPTX Ref" value="None" />
+    <ctl name="TF PCM Soft Ramp" value="4ms" />
+    <ctl name="TF Amp Gain" value="18" />
+    <ctl name="TF ASP TX1 Source" value="DSP" />
+    <ctl name="TF ASP TX2 Source" value="Zero" />
+    <ctl name="TF ASP TX3 Source" value="Zero" />
+    <ctl name="TF ASP TX4 Source" value="Zero" />
+    <ctl name="TF ASPRX1 Slot Position" value="0" />
+    <ctl name="TF ASPRX2 Slot Position" value="2" />
+    <ctl name="TF ASPTX1 Slot Position" value="0" />
+    <ctl name="TF ASPTX2 Slot Position" value="0" />
+    <ctl name="TF ASPTX3 Slot Position" value="0" />
+    <ctl name="TF ASPTX4 Slot Position" value="0" />
+    <ctl name="TF DSP RX1 Source" value="ASPRX1" />
+    <ctl name="TF DSP RX2 Source" value="ASPRX1" />
+    <ctl name="TF Noise Gate" value="51" />
+    <ctl name="TF AMP Enable Switch" value="0" />
+    <ctl name="TF Boost Class-H Tracking Enable" value="1" />
+    <ctl name="TF Boost Target Voltage" value="0" />
+    <ctl name="TF Channel Swap" value="Off" />
+    <ctl name="TF Delta Select" value="music" />
+    <ctl name="TF CLASSH CONFIG" value="0xB0405" />
+    <ctl name="TF PCM Invert" value="0" />
+
+    <!-- TF PA control RCV pin begin -->
+    <!-- Both TF&TB set SPK mode if enble this ctl -->
+    <ctl name="TF Enable RCV Pin Control" value="1" />
+    <!-- TF PA control RCV pin end -->
+
+    <ctl name="TB DSP1 Firmware" value="Protection" />
+    <ctl name="TB DSP1 Preload Switch" value="1" />
+    <ctl name="TB PCM Source" value="None" />
+    <ctl name="TB ASPTX Ref" value="None" />
+    <ctl name="TB PCM Soft Ramp" value="4ms" />
+    <ctl name="TB Amp Gain" value="18" />
+    <ctl name="TB ASP TX1 Source" value="DSP" />
+    <ctl name="TB ASP TX2 Source" value="Zero" />
+    <ctl name="TB ASP TX3 Source" value="Zero" />
+    <ctl name="TB ASP TX4 Source" value="Zero" />
+    <ctl name="TB ASPRX1 Slot Position" value="0" />
+    <ctl name="TB ASPRX2 Slot Position" value="2" />
+    <ctl name="TB ASPTX1 Slot Position" value="1" />
+    <ctl name="TB ASPTX2 Slot Position" value="0" />
+    <ctl name="TB ASPTX3 Slot Position" value="0" />
+    <ctl name="TB ASPTX4 Slot Position" value="0" />
+    <ctl name="TB DSP RX1 Source" value="ASPRX1" />
+    <ctl name="TB DSP RX2 Source" value="ASPRX1" />
+    <ctl name="TB Noise Gate" value="51" />
+    <ctl name="TB AMP Enable Switch" value="0" />
+    <ctl name="TB Boost Class-H Tracking Enable" value="1" />
+    <ctl name="TB Boost Target Voltage" value="0" />
+    <ctl name="TB Channel Swap" value="Off" />
+    <ctl name="TB Delta Select" value="music" />
+    <ctl name="TB CLASSH CONFIG" value="0xB0405" />
+    <ctl name="TB PCM Invert" value="0" />
+
+    <ctl name="B DSP1 Firmware" value="Protection" />
+    <ctl name="B DSP1 Preload Switch" value="1" />
+    <ctl name="B PCM Source" value="None" />
+    <ctl name="B ASPTX Ref" value="None" />
+    <ctl name="B PCM Soft Ramp" value="4ms" />
+    <ctl name="B Amp Gain" value="18" />
+    <ctl name="B ASP TX1 Source" value="DSP" />
+    <ctl name="B ASP TX2 Source" value="Zero" />
+    <ctl name="B ASP TX3 Source" value="Zero" />
+    <ctl name="B ASP TX4 Source" value="Zero" />
+    <ctl name="B ASPRX1 Slot Position" value="1" />
+    <ctl name="B ASPRX2 Slot Position" value="4" />
+    <ctl name="B ASPTX1 Slot Position" value="2" />
+    <ctl name="B ASPTX2 Slot Position" value="0" />
+    <ctl name="B ASPTX3 Slot Position" value="0" />
+    <ctl name="B ASPTX4 Slot Position" value="0" />
+    <ctl name="B DSP RX1 Source" value="ASPRX1" />
+    <ctl name="B DSP RX2 Source" value="ASPRX1" />
+    <ctl name="B Noise Gate" value="51" />
+    <ctl name="B AMP Enable Switch" value="0" />
+    <ctl name="B Boost Class-H Tracking Enable" value="1" />
+    <ctl name="B Boost Target Voltage" value="0" />
+    <ctl name="B Channel Swap" value="Off" />
+    <ctl name="B Delta Select" value="music" />
+    <ctl name="B CLASSH CONFIG" value="0xB0405" />
+    <ctl name="B PCM Invert" value="0" />
+    <!-- cirrus CS35L43 controls end -->
+
+    <path name="speaker">
+        <ctl name="TF Enable RCV Pin Control" value="1" />
+        <ctl name="TF PCM Source" value="DSP" />
+        <ctl name="TF ASPTX Ref" value="Ref" />
+        <ctl name="TF AMP Enable Switch" value="1" />
+        <ctl name="TF Noise Gate" value="16245" />
+        <ctl name="TB PCM Source" value="DSP" />
+        <ctl name="TB ASPTX Ref" value="Ref" />
+        <ctl name="TB AMP Enable Switch" value="1" />
+        <ctl name="TB Noise Gate" value="16245" />
+        <ctl name="B PCM Source" value="DSP" />
+        <ctl name="B ASPTX Ref" value="Ref" />
+        <ctl name="B AMP Enable Switch" value="1" />
+        <ctl name="B Noise Gate" value="16245" />
+    </path>
+
+    <path name="speaker-mono">
+        <ctl name="TF Enable RCV Pin Control" value="1" />
+        <ctl name="TF PCM Source" value="DSP" />
+        <ctl name="TF ASPTX Ref" value="Ref" />
+        <ctl name="TF AMP Enable Switch" value="1" />
+        <ctl name="TB PCM Source" value="DSP" />
+        <ctl name="TB ASPTX Ref" value="Ref" />
+        <ctl name="TB AMP Enable Switch" value="1" />
+    </path>
+
+    <path name="speaker-mono-2">
+        <ctl name="TF Enable RCV Pin Control" value="1" />
+        <ctl name="TF PCM Source" value="DSP" />
+        <ctl name="TF ASPTX Ref" value="Ref" />
+        <ctl name="TF AMP Enable Switch" value="1" />
+        <ctl name="TF Delta Select" value="voice" />
+        <ctl name="TB PCM Source" value="DSP" />
+        <ctl name="TB ASPTX Ref" value="Ref" />
+        <ctl name="TB AMP Enable Switch" value="1" />
+        <ctl name="TB Delta Select" value="voice" />
+        <ctl name="B PCM Source" value="DSP" />
+        <ctl name="B ASPTX Ref" value="Ref" />
+        <ctl name="B AMP Enable Switch" value="1" />
+        <ctl name="B Delta Select" value="voice" />
+    </path>
+
+    <path name="speaker-mono-2-device-fold">
+        <ctl name="TF Enable RCV Pin Control" value="1" />
+        <ctl name="TF PCM Source" value="DSP" />
+        <ctl name="TF ASPTX Ref" value="Ref" />
+        <ctl name="TF AMP Enable Switch" value="1" />
+        <ctl name="TF Delta Select" value="voice-fold" />
+        <ctl name="TB PCM Source" value="DSP" />
+        <ctl name="TB ASPTX Ref" value="Ref" />
+        <ctl name="TB AMP Enable Switch" value="1" />
+        <ctl name="TB Delta Select" value="voice-fold" />
+        <ctl name="B PCM Source" value="DSP" />
+        <ctl name="B ASPTX Ref" value="Ref" />
+        <ctl name="B AMP Enable Switch" value="1" />
+        <ctl name="B Delta Select" value="voice-fold" />
+    </path>
+
+    <path name="speaker-top">
+        <ctl name="TF Enable RCV Pin Control" value="1" />
+        <ctl name="TF PCM Source" value="ASPRX1" />
+        <ctl name="TF AMP Enable Switch" value="1" />
+        <ctl name="TB PCM Source" value="ASPRX1" />
+        <ctl name="TB AMP Enable Switch" value="1" />
+        <ctl name="TF Amp Gain" value="3" />
+        <ctl name="TB Amp Gain" value="3" />
+    </path>
+
+    <path name="speaker-bot">
+        <ctl name="B PCM Source"  value="ASPRX1" />
+        <ctl name="B AMP Enable Switch" value="1" />
+        <ctl name="B Amp Gain" value="8" />
+    </path>
+
+   <path name="speaker-mono-vbat">
+       <path name="speaker-mono" />
+   </path>
+
+   <path name="speaker-mono-2-vbat">
+       <path name="speaker-mono-2" />
+   </path>
+
+   <path name="speaker-vbat">
+       <path name="speaker" />
+   </path>
+
+    <path name="speaker-mic">
+        <path name="amic3" />
+    </path>
+
+    <path name="speaker-mic-liquid">
+        <path name="amic5" />
+    </path>
+
+    <path name="speaker-protected">
+        <path name="speaker" />
+    </path>
+
+    <path name="voice-speaker-protected">
+        <path name="speaker-mono" />
+    </path>
+
+    <path name="voice-speaker-2-protected">
+        <path name="speaker-mono-2" />
+    </path>
+
+    <path name="speaker-protected-vbat">
+        <path name="speaker-protected" />
+    </path>
+
+    <path name="voice-speaker-protected-vbat">
+        <path name="voice-speaker-protected" />
+    </path>
+
+    <path name="voice-speaker-2-protected-vbat">
+        <path name="voice-speaker-2-protected" />
+    </path>
+
+    <path name="handset">
+        <ctl name="TF Enable RCV Pin Control" value="0" />
+        <ctl name="TF PCM Source" value="DSP" />
+        <ctl name="TF ASPTX Ref" value="Ref" />
+        <ctl name="TF AMP Enable Switch" value="1" />
+        <ctl name="TF Amp Gain" value="18" />
+        <ctl name="TF PCM Invert" value="0" />
+        <ctl name="TF Delta Select" value="handset" />
+        <ctl name="TB PCM Source" value="DSP" />
+        <ctl name="TB ASPTX Ref" value="Ref" />
+        <ctl name="TB AMP Enable Switch" value="1" />
+        <ctl name="TB Amp Gain" value="18" />
+        <ctl name="TB PCM Invert" value="1" />
+        <ctl name="TB Delta Select" value="handset" />
+    </path>
+
+    <path name="handset-forceboost">
+        <ctl name="TF Enable RCV Pin Control" value="0" />
+        <ctl name="TF PCM Source" value="DSP" />
+        <ctl name="TF ASPTX Ref" value="Ref" />
+        <ctl name="TF AMP Enable Switch" value="1" />
+        <ctl name="TF Amp Gain" value="18" />
+        <ctl name="TF CLASSH CONFIG" value="0x2E0405" />
+        <ctl name="TF PCM Invert" value="0" />
+        <ctl name="TF Delta Select" value="handset" />
+        <ctl name="TB PCM Source" value="DSP" />
+        <ctl name="TB ASPTX Ref" value="Ref" />
+        <ctl name="TB AMP Enable Switch" value="1" />
+        <ctl name="TB Amp Gain" value="18" />
+        <ctl name="TB CLASSH CONFIG" value="0x2E0405" />
+        <ctl name="TB PCM Invert" value="1" />
+        <ctl name="TB Delta Select" value="handset" />
+    </path>
+
+    <path name="handset-device-fold">
+        <ctl name="TF Enable RCV Pin Control" value="0" />
+        <ctl name="TF PCM Source" value="DSP" />
+        <ctl name="TF ASPTX Ref" value="Ref" />
+        <ctl name="TF AMP Enable Switch" value="1" />
+        <ctl name="TF Amp Gain" value="18" />
+        <ctl name="TF PCM Invert" value="1" />
+        <ctl name="TF Delta Select" value="handset-fold" />
+        <ctl name="TB PCM Source" value="DSP" />
+        <ctl name="TB ASPTX Ref" value="Ref" />
+        <ctl name="TB AMP Enable Switch" value="1" />
+        <ctl name="TB Amp Gain" value="18" />
+        <ctl name="TB PCM Invert" value="0" />
+        <ctl name="TB Delta Select" value="handset-fold" />
+    </path>
+
+    <path name="handset-device-fold-forceboost">
+        <ctl name="TF Enable RCV Pin Control" value="0" />
+        <ctl name="TF PCM Source" value="DSP" />
+        <ctl name="TF ASPTX Ref" value="Ref" />
+        <ctl name="TF AMP Enable Switch" value="1" />
+        <ctl name="TF Amp Gain" value="18" />
+        <ctl name="TF CLASSH CONFIG" value="0x2E0405" />
+        <ctl name="TF PCM Invert" value="1" />
+        <ctl name="TF Delta Select" value="handset-fold" />
+        <ctl name="TB PCM Source" value="DSP" />
+        <ctl name="TB ASPTX Ref" value="Ref" />
+        <ctl name="TB AMP Enable Switch" value="1" />
+        <ctl name="TB Amp Gain" value="18" />
+        <ctl name="TB CLASSH CONFIG" value="0x2E0405" />
+        <ctl name="TB PCM Invert" value="0" />
+        <ctl name="TB Delta Select" value="handset-fold" />
+    </path>
+
+    <path name="handset-front">
+        <ctl name="TF Enable RCV Pin Control" value="0" />
+        <ctl name="TF PCM Source" value="ASPRX1" />
+        <ctl name="TF ASPTX Ref" value="Ref" />
+        <ctl name="TF AMP Enable Switch" value="1" />
+        <ctl name="TF Amp Gain" value="0" />
+    </path>
+
+    <path name="handset-back">
+        <ctl name="TF Enable RCV Pin Control" value="0" />
+        <ctl name="TB PCM Source" value="ASPRX1" />
+        <ctl name="TB ASPTX Ref" value="Ref" />
+        <ctl name="TB AMP Enable Switch" value="1" />
+        <ctl name="TB Amp Gain" value="0" />
+    </path>
+
+    <!-- PA delta path begin -->
+    <path name="music-delta">
+        <ctl name="TF Delta Select" value="music" />
+        <ctl name="TB Delta Select" value="music" />
+        <ctl name="B Delta Select" value="music" />
+        <ctl name="TF PCM Invert" value="0" />
+        <ctl name="TB PCM Invert" value="0" />
+    </path>
+
+    <path name="music-fold-delta">
+        <ctl name="TF Delta Select" value="music-fold" />
+        <ctl name="TB Delta Select" value="music-fold" />
+        <ctl name="B Delta Select" value="music-fold" />
+        <ctl name="TF PCM Invert" value="0" />
+        <ctl name="TB PCM Invert" value="0" />
+    </path>
+    <!-- PA delta path end -->
+
+    <path name="handset-mic">
+        <path name="amic1" />
+    </path>
+
+    <path name="top-mic">
+        <path name="amic3" />
+    </path>
+
+    <path name="main-mic">
+        <path name="amic1" />
+    </path>
+
+    <path name="back-mic">
+        <path name="amic4" />
+        <ctl name="TX_DEC3 Volume" value="102" />
+    </path>
+
+    <path name="handset-dmic-endfire">
+        <!-- main mic -->
+        <ctl name="TX DEC2 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX2" value="SWR_MIC4" />
+        <ctl name="TX_AIF1_CAP Mixer DEC2" value="1" />
+        <ctl name="ADC1 ChMap" value="SWRM_TX2_CH1" />
+        <ctl name="ADC1 MUX" value="CH1_AMIC1" />
+        <ctl name="TX0 MODE" value="ADC_LP" />
+        <ctl name="ADC1_MIXER Switch" value="1" />
+        <ctl name="AMIC1_MIXER Switch" value="1" />
+
+        <!-- top mic -->
+        <ctl name="TX DEC5 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX5" value="SWR_MIC8" />
+        <ctl name="TX_AIF1_CAP Mixer DEC5" value="1" />
+        <ctl name="ADC3 ChMap" value="SWRM_TX3_CH1" />
+        <ctl name="ADC3 MUX" value="CH3_AMIC3" />
+        <ctl name="TX2 MODE" value="ADC_LP" />
+        <ctl name="ADC3_MIXER Switch" value="1" />
+        <ctl name="AMIC3_MIXER Switch" value="1" />
+
+        <ctl name="ADC1 Volume" value="8" />
+        <ctl name="ADC3 Volume" value="8" />
+    </path>
+
+    <path name="handset-dmic-endfire-device-fold">
+        <!-- back mic -->
+        <ctl name="TX DEC3 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX3" value="SWR_MIC9" />
+        <ctl name="TX_AIF1_CAP Mixer DEC3" value="1" />
+        <ctl name="ADC4 MUX" value="CH4_AMIC4" />
+        <ctl name="ADC4 ChMap" value="SWRM_TX3_CH2" />
+        <ctl name="TX3 MODE" value="ADC_LP" />
+        <ctl name="ADC4_MIXER Switch" value="1" />
+        <ctl name="AMIC4_MIXER Switch" value="1" />
+
+        <!-- top mic -->
+        <ctl name="TX DEC5 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX5" value="SWR_MIC8" />
+        <ctl name="TX_AIF1_CAP Mixer DEC5" value="1" />
+        <ctl name="ADC3 ChMap" value="SWRM_TX3_CH1" />
+        <ctl name="ADC3 MUX" value="CH3_AMIC3" />
+        <ctl name="TX2 MODE" value="ADC_LP" />
+        <ctl name="ADC3_MIXER Switch" value="1" />
+        <ctl name="AMIC3_MIXER Switch" value="1" />
+
+        <ctl name="ADC4 Volume" value="8" />
+        <ctl name="ADC3 Volume" value="8" />
+    </path>
+
+    <path name="speaker-dmic-endfire">
+        <!-- main mic -->
+        <ctl name="TX DEC2 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX2" value="SWR_MIC4" />
+        <ctl name="TX_AIF1_CAP Mixer DEC2" value="1" />
+        <ctl name="ADC1 ChMap" value="SWRM_TX2_CH1" />
+        <ctl name="ADC1 MUX" value="CH1_AMIC1" />
+        <ctl name="TX0 MODE" value="ADC_LP" />
+        <ctl name="ADC1_MIXER Switch" value="1" />
+        <ctl name="AMIC1_MIXER Switch" value="1" />
+
+        <!-- top mic -->
+        <ctl name="TX DEC5 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX5" value="SWR_MIC8" />
+        <ctl name="TX_AIF1_CAP Mixer DEC5" value="1" />
+        <ctl name="ADC3 ChMap" value="SWRM_TX3_CH1" />
+        <ctl name="ADC3 MUX" value="CH3_AMIC3" />
+        <ctl name="TX2 MODE" value="ADC_LP" />
+        <ctl name="ADC3_MIXER Switch" value="1" />
+        <ctl name="AMIC3_MIXER Switch" value="1" />
+
+        <ctl name="ADC1 Volume" value="6" />
+        <ctl name="ADC3 Volume" value="6" />
+    </path>
+
+    <path name="speaker-dmic-endfire-device-fold">
+        <!-- back mic -->
+        <ctl name="TX DEC3 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX3" value="SWR_MIC9" />
+        <ctl name="TX_AIF1_CAP Mixer DEC3" value="1" />
+        <ctl name="ADC4 MUX" value="CH4_AMIC4" />
+        <ctl name="ADC4 ChMap" value="SWRM_TX3_CH2" />
+        <ctl name="TX3 MODE" value="ADC_LP" />
+        <ctl name="ADC4_MIXER Switch" value="1" />
+        <ctl name="AMIC4_MIXER Switch" value="1" />
+
+        <!-- top mic -->
+        <ctl name="TX DEC5 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX5" value="SWR_MIC8" />
+        <ctl name="TX_AIF1_CAP Mixer DEC5" value="1" />
+        <ctl name="ADC3 ChMap" value="SWRM_TX3_CH1" />
+        <ctl name="ADC3 MUX" value="CH3_AMIC3" />
+        <ctl name="TX2 MODE" value="ADC_LP" />
+        <ctl name="ADC3_MIXER Switch" value="1" />
+        <ctl name="AMIC3_MIXER Switch" value="1" />
+
+        <ctl name="ADC4 Volume" value="6" />
+        <ctl name="ADC3 Volume" value="6" />
+    </path>
+
+    <path name="handset-stereo-dmic-ef">
+        <path name="handset-dmic-dual-adc" />
+    </path>
+
+    <path name="headphones">
+        <ctl name="RX_MACRO RX0 MUX" value="AIF1_PB" />
+        <ctl name="RX_MACRO RX1 MUX" value="AIF1_PB" />
+        <ctl name="RX INT0_1 MIX1 INP0" value="RX0" />
+        <ctl name="RX INT1_1 MIX1 INP0" value="RX1" />
+        <ctl name="RX INT0 DEM MUX" value="CLSH_DSM_OUT" />
+        <ctl name="RX INT1 DEM MUX" value="CLSH_DSM_OUT" />
+        <ctl name="HPHL Compander" value="0" />
+        <ctl name="HPHR Compander" value="0" />
+        <ctl name="HPHL XTALK" value="0" />
+        <ctl name="HPHR XTALK" value="0" />
+        <ctl name="HPHL Volume" value="0" />
+        <ctl name="HPHR Volume" value="0" />
+        <ctl name="HPHL_RDAC Switch" value="1" />
+        <ctl name="HPHR_RDAC Switch" value="1" />
+        <ctl name="RX_HPH_PWR_MODE" value="LOHIFI" />
+        <ctl name="RX HPH Mode" value="CLS_AB" />
+    </path>
+
+    <path name="headphones-and-haptics">
+        <ctl name="RX_MACRO RX0 MUX" value="AIF1_PB" />
+        <ctl name="RX_MACRO RX1 MUX" value="AIF1_PB" />
+        <ctl name="RX INT0_1 MIX1 INP0" value="RX0" />
+        <ctl name="RX INT1_1 MIX1 INP0" value="RX1" />
+        <ctl name="RX INT0 DEM MUX" value="CLSH_DSM_OUT" />
+        <ctl name="RX INT1 DEM MUX" value="CLSH_DSM_OUT" />
+        <ctl name="HPHL Compander" value="0" />
+        <ctl name="HPHR Compander" value="0" />
+        <ctl name="HPHL XTALK" value="1" />
+        <ctl name="HPHR XTALK" value="1" />
+        <ctl name="HPHL_RDAC Switch" value="1" />
+        <ctl name="HPHR_RDAC Switch" value="1" />
+        <ctl name="SWR DAC_Port Switch" value="1" />
+    </path>
+
+    <path name="tty-headphones">
+        <ctl name="RX_MACRO RX0 MUX" value="AIF1_PB" />
+        <ctl name="RX INT0_1 MIX1 INP0" value="RX0" />
+        <ctl name="RX INT0 DEM MUX" value="CLSH_DSM_OUT" />
+        <ctl name="HPHL Compander" value="0" />
+        <ctl name="HPHL XTALK" value="1" />
+        <ctl name="HPHL_RDAC Switch" value="1" />
+    </path>
+
+    <path name="voice-headphones">
+        <ctl name="RX_MACRO RX0 MUX" value="AIF1_PB" />
+        <ctl name="RX_MACRO RX1 MUX" value="AIF1_PB" />
+        <ctl name="RX INT0_1 MIX1 INP0" value="RX0" />
+        <ctl name="RX INT1_1 MIX1 INP0" value="RX1" />
+        <ctl name="RX INT0 DEM MUX" value="CLSH_DSM_OUT" />
+        <ctl name="RX INT1 DEM MUX" value="CLSH_DSM_OUT" />
+        <ctl name="HPHL Compander" value="0" />
+        <ctl name="HPHR Compander" value="0" />
+        <ctl name="HPHL XTALK" value="1" />
+        <ctl name="HPHR XTALK" value="1" />
+        <ctl name="HPHL Volume" value="0" />
+        <ctl name="HPHR Volume" value="0" />
+        <ctl name="HPHL_RDAC Switch" value="1" />
+        <ctl name="HPHR_RDAC Switch" value="1" />
+    </path>
+
+    <path name="handset-mic-unprocessed">
+        <!-- main mic -->
+        <ctl name="TX DEC2 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX2" value="SWR_MIC4" />
+        <ctl name="TX_AIF1_CAP Mixer DEC2" value="1" />
+        <ctl name="ADC1 MUX" value="CH1_AMIC1" />
+        <ctl name="ADC1 ChMap" value="SWRM_TX2_CH1" />
+        <ctl name="TX0 MODE" value="ADC_LP" />
+        <ctl name="ADC1_MIXER Switch" value="1" />
+        <ctl name="AMIC1_MIXER Switch" value="1" />
+
+        <!-- top mic -->
+        <ctl name="TX DEC5 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX5" value="SWR_MIC8" />
+        <ctl name="TX_AIF1_CAP Mixer DEC5" value="1" />
+        <ctl name="ADC3 MUX" value="CH3_AMIC3" />
+        <ctl name="ADC3 ChMap" value="SWRM_TX3_CH1" />
+        <ctl name="TX2 MODE" value="ADC_LP" />
+        <ctl name="ADC3_MIXER Switch" value="1" />
+        <ctl name="AMIC3_MIXER Switch" value="1" />
+
+        <ctl name="ADC1 Volume" value="6" />
+        <ctl name="ADC3 Volume" value="6" />
+        <ctl name="TX_DEC2 Volume" value="71" />
+        <ctl name="TX_DEC5 Volume" value="71" />
+    </path>
+
+    <!-- Dual ADC MIC devices -->
+    <path name="handset-dmic-dual-adc">
+        <!-- top mic -->
+        <ctl name="TX DEC0 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX0" value="SWR_MIC4" />
+        <ctl name="TX_AIF1_CAP Mixer DEC0" value="1" />
+        <ctl name="ADC1 MUX" value="CH1_AMIC3" />
+        <ctl name="ADC1 ChMap" value="SWRM_TX2_CH1" />
+        <ctl name="TX0 MODE" value="ADC_HIFI" />
+        <ctl name="ADC1_MIXER Switch" value="1" />
+        <ctl name="AMIC3_MIXER Switch" value="1" />
+        <!-- top mic -->
+        <ctl name="TX DEC1 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX1" value="SWR_MIC5" />
+        <ctl name="TX_AIF1_CAP Mixer DEC1" value="1" />
+        <ctl name="ADC2 MUX" value="CH2_AMIC3" />
+        <ctl name="ADC2 ChMap" value="SWRM_TX2_CH2" />
+        <ctl name="TX1 MODE" value="ADC_HIFI" />
+        <ctl name="ADC2_MIXER Switch" value="1" />
+
+        <!-- main mic -->
+        <ctl name="TX DEC5 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX5" value="SWR_MIC8" />
+        <ctl name="TX_AIF1_CAP Mixer DEC5" value="1" />
+        <ctl name="ADC3 MUX" value="CH3_AMIC1" />
+        <ctl name="ADC3 ChMap" value="SWRM_TX3_CH1" />
+        <ctl name="TX2 MODE" value="ADC_HIFI" />
+        <ctl name="ADC3_MIXER Switch" value="1" />
+        <ctl name="AMIC1_MIXER Switch" value="1" />
+        <!-- main mic -->
+        <ctl name="TX DEC3 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX3" value="SWR_MIC9" />
+        <ctl name="TX_AIF1_CAP Mixer DEC3" value="1" />
+        <ctl name="ADC4 MUX" value="CH4_AMIC1" />
+        <ctl name="ADC4 ChMap" value="SWRM_TX3_CH2" />
+        <ctl name="TX3 MODE" value="ADC_HIFI" />
+        <ctl name="ADC4_MIXER Switch" value="1" />
+
+        <ctl name="ADC1 Volume" value="14" />
+        <ctl name="ADC2 Volume" value="0" />
+        <ctl name="ADC3 Volume" value="0" />
+        <ctl name="ADC4 Volume" value="14" />
+    </path>
+
+    <!-- MIUI ADD: Audio_XiaoAi -->
+    <path name="va-mic-enroll">
+        <!-- main mic -->
+        <ctl name="TX DEC2 MUX" value="SWR_MIC" />
+        <ctl name="ADC1 Volume" value="8" />
+        <ctl name="TX_DEC2 Volume" value="86" />
+        <ctl name="TX SMIC MUX2" value="SWR_MIC4" />
+        <ctl name="TX_AIF1_CAP Mixer DEC2" value="1" />
+        <ctl name="ADC1 MUX" value="CH1_AMIC1" />
+        <ctl name="ADC1 ChMap" value="SWRM_TX2_CH1" />
+        <ctl name="TX0 MODE" value="ADC_LP" />
+        <ctl name="ADC1_MIXER Switch" value="1" />
+        <ctl name="AMIC1_MIXER Switch" value="1" />
+        <!-- top mic -->
+        <ctl name="TX DEC5 MUX" value="SWR_MIC" />
+        <ctl name="ADC3 Volume" value="8" />
+        <ctl name="TX_DEC5 Volume" value="90" />
+        <ctl name="TX SMIC MUX5" value="SWR_MIC8" />
+        <ctl name="TX_AIF1_CAP Mixer DEC5" value="1" />
+        <ctl name="ADC3 MUX" value="CH3_AMIC3" />
+        <ctl name="ADC3 ChMap" value="SWRM_TX3_CH1" />
+        <ctl name="TX2 MODE" value="ADC_LP" />
+        <ctl name="ADC3_MIXER Switch" value="1" />
+        <ctl name="AMIC3_MIXER Switch" value="1" />
+    </path>
+
+    <path name="va-mic-asr">
+        <ctl name="TX_AIF1_CAP Mixer DEC0" value="1" />
+        <ctl name="TX DEC0 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX0" value="SWR_MIC4" />
+        <ctl name="ADC1 MUX" value="CH1_AMIC1" />
+        <ctl name="ADC1 ChMap" value="SWRM_TX2_CH1" />
+        <ctl name="TX0 MODE" value="ADC_LP" />
+        <ctl name="ADC1_MIXER Switch" value="1" />
+        <ctl name="AMIC1_MIXER Switch" value="1" />
+        <ctl name="ADC1 Volume" value="12" />
+
+        <ctl name="TX_AIF1_CAP Mixer DEC1" value="1" />
+        <ctl name="TX DEC1 MUX" value="SWR_MIC" />
+        <ctl name="TX SMIC MUX1" value="SWR_MIC8" />
+        <ctl name="ADC3 MUX" value="CH3_AMIC3" />
+        <ctl name="ADC3 ChMap" value="SWRM_TX3_CH1" />
+        <ctl name="TX3 MODE" value="ADC_LP" />
+        <ctl name="ADC3_MIXER Switch" value="1" />
+        <ctl name="AMIC3_MIXER Switch" value="1" />
+        <ctl name="ADC3 Volume" value="12" />
+    </path>
+
+    <path name="va-mic-mono-lpi">
+        <ctl name="VA_AIF1_CAP Mixer DEC0" value="1" />
+        <ctl name="VA DEC0 MUX" value="SWR_MIC" />
+        <ctl name="VA SMIC MUX0" value="SWR_MIC4" />
+        <ctl name="ADC1 MUX" value="CH1_AMIC1" />
+        <ctl name="ADC1 ChMap" value="SWRM_TX2_CH1" />
+        <ctl name="TX0 MODE" value="ADC_LP" />
+        <ctl name="ADC1_MIXER Switch" value="1" />
+        <ctl name="AMIC1_MIXER Switch" value="1" />
+
+        <ctl name="VA_DEC0 MODE" value="ADC_LOW_PWR" />
+        <ctl name="VA_DEC0 Volume" value="90" />
+    </path>
+
+    <path name="va-mic-dmic-lpi">
+        <!-- main mic -->
+        <ctl name="VA_AIF1_CAP Mixer DEC0" value="1" />
+        <ctl name="VA DEC0 MUX" value="SWR_MIC" />
+        <ctl name="VA SMIC MUX0" value="SWR_MIC4" />
+        <ctl name="ADC1 MUX" value="CH1_AMIC1" />
+        <ctl name="ADC1 ChMap" value="SWRM_TX2_CH1" />
+        <ctl name="TX0 MODE" value="ADC_LP" />
+        <ctl name="ADC1_MIXER Switch" value="1" />
+        <ctl name="AMIC1_MIXER Switch" value="1" />
+
+        <!-- top mic -->
+        <ctl name="VA_AIF1_CAP Mixer DEC1" value="1" />
+        <ctl name="VA DEC1 MUX" value="SWR_MIC" />
+        <ctl name="VA SMIC MUX1" value="SWR_MIC8" />
+        <ctl name="ADC3 MUX" value="CH3_AMIC3" />
+        <ctl name="ADC3 ChMap" value="SWRM_TX3_CH1" />
+        <ctl name="TX2 MODE" value="ADC_LP" />
+        <ctl name="ADC3_MIXER Switch" value="1" />
+        <ctl name="AMIC3_MIXER Switch" value="1" />
+
+        <ctl name="VA_DEC0 MODE" value="ADC_LOW_PWR" />
+        <ctl name="VA_DEC1 MODE" value="ADC_LOW_PWR" />
+        <ctl name="VA_DEC0 Volume" value="90" />
+        <ctl name="VA_DEC1 Volume" value="90" />
+    </path>
+
+    <path name="va-mic-dmic">
+        <!-- main mic -->
+        <ctl name="VA_AIF1_CAP Mixer DEC0" value="1" />
+        <ctl name="VA DEC0 MUX" value="SWR_MIC" />
+        <ctl name="VA SMIC MUX1" value="SWR_MIC4" />
+        <ctl name="ADC1 MUX" value="CH1_AMIC1" />
+        <ctl name="ADC1 ChMap" value="SWRM_TX2_CH1" />
+        <ctl name="TX0 MODE" value="ADC_LP" />
+        <ctl name="ADC1_MIXER Switch" value="1" />
+        <ctl name="AMIC1_MIXER Switch" value="1" />
+
+        <!-- back mic -->
+        <ctl name="VA DEC1 MUX" value="SWR_MIC" />
+        <ctl name="VA SMIC MUX0" value="SWR_MIC9" />
+        <ctl name="VA_AIF1_CAP Mixer DEC1" value="1" />
+        <ctl name="ADC4 MUX" value="CH4_AMIC4" />
+        <ctl name="ADC4 ChMap" value="SWRM_TX3_CH2" />
+        <ctl name="TX3 MODE" value="ADC_LP" />
+        <ctl name="ADC4_MIXER Switch" value="1" />
+        <ctl name="AMIC4_MIXER Switch" value="1" />
+
+        <ctl name="VA_DEC0 MODE" value="ADC_LOW_PWR" />
+        <ctl name="VA_DEC1 MODE" value="ADC_LOW_PWR" />
+    </path>
+
+    <path name="va-mic-device-fold-dmic">
+        <!-- back mic -->
+        <ctl name="VA DEC0 MUX" value="SWR_MIC" />
+        <ctl name="VA SMIC MUX0" value="SWR_MIC9" />
+        <ctl name="VA_AIF1_CAP Mixer DEC0" value="1" />
+        <ctl name="ADC4 MUX" value="CH4_AMIC4" />
+        <ctl name="ADC4 ChMap" value="SWRM_TX3_CH2" />
+        <ctl name="TX0 MODE" value="ADC_LP" />
+        <ctl name="ADC4_MIXER Switch" value="1" />
+        <ctl name="AMIC4_MIXER Switch" value="1" />
+
+        <ctl name="VA_DEC0 MODE" value="ADC_LOW_PWR" />
+    </path>
+    <!-- END Audio_XiaoAi -->
+</mixer>

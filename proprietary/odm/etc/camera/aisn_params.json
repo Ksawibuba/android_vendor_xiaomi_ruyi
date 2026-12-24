@@ -1,0 +1,523 @@
+{
+    "ellc": {
+        "phone_version": "N11",
+        "model_version": "{1, 1, 3, 0}",
+        "hdr": "true",
+        "resize": "false",
+        "shape_patch": [
+            512,
+            512
+        ],
+        "overlap": [
+            16,
+            16
+        ],
+        "snpe": {
+            "runtime": "dsp",
+            "isDebug": 0,
+            "dlcs": [
+                {
+                    "Scene": "WIDE_EV0_BASE_MFNR",
+                    "bin_name": "aisn.bin",
+                    "dlc_name": "jdd_ev0_ov50e_217.dlc",
+                    "dlc_desc": "jdd_quant_240423_ModelJDD240329_relu_sdsr_N8W_finetune_cat",
+                    "input": {
+                        "name": "input_1",
+                        "shape": [
+                            1,
+                            528,
+                            528,
+                            13
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259021893143654e-05,
+                        "encoding": "tf16"
+                    },
+                    "output": {
+                        "name": "output_1",
+                        "shape": [
+                            1,
+                            528,
+                            528,
+                            3
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259021893143654e-05,
+                        "encoding": "tf16"
+                    },
+                    "dlc_index": 2
+                },
+                {
+                    "Scene": "WIDE_EVN_BASE_SFNR",
+                    "bin_name": "aisn.bin",
+                    "dlc_name": "178410402023092502_fix_in-output_quantized_213.dlc",
+                    "input": {
+                        "name": "Placeholder:0",
+                        "shape": [
+                            1,
+                            784,
+                            1040,
+                            4
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259021893143654e-05,
+                        "encoding": "tf16"
+                    },
+                    "output": {
+                        "name": "Add_1:0",
+                        "shape": [
+                            1,
+                            784,
+                            1040,
+                            4
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259021893143654e-05,
+                        "encoding": "tf16"
+                    },
+                    "dlc_index": 0
+                },
+                {
+                    "Scene": "WIDE_EVN_SFNR",
+                    "bin_name": "aisn.bin",
+                    "dlc_name": "jdd_evnn_ov50e_217.dlc",
+                    "dlc_desc": "train_qat_CapV9_npy_CR3crop1colorrandomawb_0916_noisemap_preloads_sgain2_N8_6400_800_tfqat7_quant",
+                    "input": {
+                        "name": "Placeholder:0",
+                        "shape": [
+                            1,
+                            800,
+                            1056,
+                            5
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259022e-05,
+                        "encoding": "tf16"
+                    },
+                    "output": {
+                        "name": "DepthToSpace:0",
+                        "shape": [
+                            1,
+                            1600,
+                            2112,
+                            3
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259022e-05,
+                        "encoding": "tf16"
+                    },
+                    "dlc_index": 3
+                },
+                {
+                    "Scene": "WIDE_EVNN_SFNR",
+                    "bin_name": "aisn.bin",
+                    "dlc_name": "jdd_evnn_ov50e_217.dlc",
+                    "dlc_desc": "train_qat_CapV9_npy_CR3crop1colorrandomawb_0916_noisemap_preloads_sgain2_N8_6400_800_tfqat7_quant",
+                    "input": {
+                        "name": "Placeholder:0",
+                        "shape": [
+                            1,
+                            800,
+                            1056,
+                            5
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259022e-05,
+                        "encoding": "tf16"
+                    },
+                    "output": {
+                        "name": "DepthToSpace:0",
+                        "shape": [
+                            1,
+                            1600,
+                            2112,
+                            3
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259022e-05,
+                        "encoding": "tf16"
+                    },
+                    "dlc_index": 3
+                },
+                {
+                    "Scene": "WIDE_MERGE_SFNR",
+                    "bin_name": "aisn.bin",
+                    "dlc_name": "sn-merge_178410402023053101-2.10.1-0713.dlc",
+                    "input": {
+                        "name": "Placeholder:0",
+                        "shape": [
+                            1,
+                            784,
+                            1040,
+                            4
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259021893143654e-05,
+                        "encoding": "tf16"
+                    },
+                    "output": {
+                        "name": "Add_4:0",
+                        "shape": [
+                            1,
+                            784,
+                            1040,
+                            4
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259021893143654e-05,
+                        "encoding": "tf16"
+                    },
+                    "dlc_index": 7
+                },
+                {
+                    "Scene": "UW_EV0_BASE_MFNR",
+                    "bin_name": "aisn.bin",
+                    "dlc_name": "n11u_sn_uw_quantized_1024_1.dlc",
+                    "input": {
+                        "name": "Placeholder:0",
+                        "shape": [
+                            1,
+                            784,
+                            1040,
+                            16
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259021893143654e-05,
+                        "encoding": "tf16"
+                    },
+                    "output": {
+                        "name": "g_conv10/Conv2D:0",
+                        "shape": [
+                            1,
+                            784,
+                            1040,
+                            4
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259021893143654e-05,
+                        "encoding": "tf16"
+                    },
+                    "dlc_index": 4
+                },
+                {
+                    "Scene": "UW_EVN_BASE_SFNR",
+                    "bin_name": "aisn.bin",
+                    "dlc_name": "sfnr_uw_grbg_snpe213.dlc",
+                    "input": {
+                        "name": "Placeholder:0",
+                        "shape": [
+                            1,
+                            784,
+                            1040,
+                            4
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259021893143654e-05,
+                        "encoding": "tf16"
+                    },
+                    "output": {
+                        "name": "output:0",
+                        "shape": [
+                            1,
+                            784,
+                            1040,
+                            4
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259021893143654e-05,
+                        "encoding": "tf16"
+                    },
+                    "dlc_index": 6
+                },
+                {
+                    "Scene": "UW_EVN_SFNR",
+                    "bin_name": "aisn.bin",
+                    "dlc_name": "sn-evnevnn_178410402023071302-0720_quantized-2.12.dlc",
+                    "input": {
+                        "name": "Placeholder:0",
+                        "shape": [
+                            1,
+                            784,
+                            1040,
+                            8
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259021893143654e-05,
+                        "encoding": "tf16"
+                    },
+                    "output": {
+                        "name": "m_tail/Conv2D:0",
+                        "shape": [
+                            1,
+                            784,
+                            1040,
+                            8
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259021893143654e-05,
+                        "encoding": "tf16"
+                    },
+                    "dlc_index": 6
+                },
+                {
+                    "Scene": "UW_EVNN_SFNR",
+                    "bin_name": "aisn.bin",
+                    "dlc_name": "178410402023091402_fix_in-output_quantized_213.dlc",
+                    "input": {
+                        "name": "Placeholder:0",
+                        "shape": [
+                            1,
+                            784,
+                            1040,
+                            4
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259021893143654e-05,
+                        "encoding": "tf16"
+                    },
+                    "output": {
+                        "name": "Add_1:0",
+                        "shape": [
+                            1,
+                            784,
+                            1040,
+                            4
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259021893143654e-05,
+                        "encoding": "tf16"
+                    },
+                    "dlc_index": 1
+                },
+                {
+                    "Scene": "UW_MERGE_SFNR",
+                    "bin_name": "aisn.bin",
+                    "dlc_name": "sn-merge_178410402023053101-2.10.1-0713.dlc",
+                    "input": {
+                        "name": "Placeholder:0",
+                        "shape": [
+                            1,
+                            784,
+                            1040,
+                            4
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259021893143654e-05,
+                        "encoding": "tf16"
+                    },
+                    "output": {
+                        "name": "Add_4:0",
+                        "shape": [
+                            1,
+                            784,
+                            1040,
+                            4
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259021893143654e-05,
+                        "encoding": "tf16"
+                    },
+                    "dlc_index": 7
+                },
+                {
+                    "Scene": "TELE_EV0_BASE_MFNR",
+                    "bin_name": "aisn.bin",
+                    "dlc_name": "htp_aimet_op9_sm8650_snpe217.dlc",
+                    "dlc_desc": "jdd_quant_240424_n8tele_distill-relu",
+                    "input": {
+                        "name": "input_1",
+                        "shape": [
+                            1,
+                            528,
+                            528,
+                            13
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259021893143654e-05,
+                        "encoding": "tf16"
+                    },
+                    "output": {
+                        "name": "output_1",
+                        "shape": [
+                            1,
+                            528,
+                            528,
+                            3
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259021893143654e-05,
+                        "encoding": "tf16"
+                    },
+                    "dlc_index": 1
+                },
+                {
+                    "Scene": "TELE_EVN_BASE_SFNR",
+                    "bin_name": "aisn.bin",
+                    "dlc_name": "178410402023092502_fix_in-output_quantized_213.dlc",
+                    "input": {
+                        "name": "Placeholder:0",
+                        "shape": [
+                            1,
+                            512,
+                            512,
+                            5
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259022e-05,
+                        "encoding": "tf16"
+                    },
+                    "output": {
+                        "name": "Add_1:0",
+                        "shape": [
+                            1,
+                            1024,
+                            1024,
+                            3
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259022e-05,
+                        "encoding": "tf16"
+                    },
+                    "dlc_index": 0
+                },
+                {
+                    "Scene": "TELE_EVN_SFNR",
+                    "bin_name": "aisn.bin",
+                    "dlc_name": "jdd_evnn_tele_217.dlc",
+                    "dlc_desc": "quantization_torch_train_qat_CapV6_npy_awb_L1ssimgrad_purple8_gamma2_randomawbFalse_blue1_0916_red10_noisemap_preload3_6400_epoch6_export_model_quant",
+                    "input": {
+                        "name": "input",
+                        "shape": [
+                            1,
+                            800,
+                            1056,
+                            5
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259022e-05,
+                        "encoding": "tf16"
+                    },
+                    "output": {
+                        "name": "output",
+                        "shape": [
+                            1,
+                            1600,
+                            2112,
+                            3
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259022e-05,
+                        "encoding": "tf16"
+                    },
+                    "dlc_index": 4
+                },
+                {
+                    "Scene": "TELE_EVNN_SFNR",
+                    "bin_name": "aisn.bin",
+                    "dlc_name": "jdd_evnn_tele_217.dlc",
+                    "dlc_desc": "quantization_torch_train_qat_CapV6_npy_awb_L1ssimgrad_purple8_gamma2_randomawbFalse_blue1_0916_red10_noisemap_preload3_6400_epoch6_export_model_quant",
+                    "input": {
+                        "name": "input",
+                        "shape": [
+                            1,
+                            800,
+                            1056,
+                            5
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259022e-05,
+                        "encoding": "tf16"
+                    },
+                    "output": {
+                        "name": "output",
+                        "shape": [
+                            1,
+                            1600,
+                            2112,
+                            3
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259022e-05,
+                        "encoding": "tf16"
+                    },
+                    "dlc_index": 4
+                },
+                {
+                    "Scene": "TELE_MERGE_SFNR",
+                    "bin_name": "aisn.bin",
+                    "dlc_name": "sn-merge_178410402023053101-2.10.1-0713.dlc",
+                    "input": {
+                        "name": "Placeholder:0",
+                        "shape": [
+                            1,
+                            784,
+                            1040,
+                            4
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259021893143654e-05,
+                        "encoding": "tf16"
+                    },
+                    "output": {
+                        "name": "Add_4:0",
+                        "shape": [
+                            1,
+                            784,
+                            1040,
+                            4
+                        ],
+                        "offset": 0,
+                        "delta": 1.5259021893143654e-05,
+                        "encoding": "tf16"
+                    },
+                    "dlc_index": 7
+                }
+            ]
+        },
+        "relight_setting": {
+            "range1_luxindex_start": 495.0,
+            "range1_luxindex_end": 520.0,
+            "range1_luxindex_start_ratio": 1.0,
+            "range1_luxindex_end_ratio": 1.0,
+            "range2_luxindex_start": 520.0,
+            "range2_luxindex_end": 540.0,
+            "range2_luxindex_start_ratio": 1.0,
+            "range2_luxindex_end_ratio": 1.0,
+            "range3_luxindex_start": 540.0,
+            "range3_luxindex_end": 550.0,
+            "range3_luxindex_start_ratio": 1.0,
+            "range3_luxindex_end_ratio": 1.0,
+            "range4_luxindex_start": 550.0,
+            "range4_luxindex_end": 580.0,
+            "range4_luxindex_start_ratio": 1.0,
+            "range4_luxindex_end_ratio": 1.0
+        },
+        "Threshold": {
+            "T_brightness": 150,
+            "T_dark_scene": 25000,
+            "T_motion_1": 15,
+            "T_motion_2": 50000000,
+            "T_over_expose_threshold": 3500,
+            "T_clip_ratio": 0.36,
+            "T_first_frame_luxindex": 260,
+            "T_merge_ratio": 0.95,
+            "T_pow_merge_ratio": [
+                200,
+                200,
+                200,
+                200,
+                100,
+                200,
+                200,
+                200,
+                200,
+                100,
+                200,
+                200,
+                200,
+                200,
+                100
+            ]
+        }
+    }
+}

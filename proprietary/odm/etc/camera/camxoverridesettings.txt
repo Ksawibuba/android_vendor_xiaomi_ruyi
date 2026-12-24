@@ -1,0 +1,565 @@
+# xiaomi ruyi setting file
+multiCameraLogicalXMLFile=ruyi.xml
+
+#Video Filter & Bokeh & Beauty
+isFrontVideoBokehSupported=TRUE
+isVideoFilterSupported=TRUE
+superVideoFilterVersion=1
+isVideoBeautifierSupported=TRUE
+isVideoBeautyEISSupported=TRUE
+isVideoBeautyScreenshotSupported=TRUE
+
+#Rear Video Beauty Enhancement
+isRearVideoBeautyEnhancementSupported=1
+
+# TS skinbeautifier
+isBeautyVersion=72
+isGLBeautyVersion=71
+enableEGLCache=TRUE
+isBeautyOptionConfigSupported=1
+isBeautyRemoveNevusSupported=1
+isBeautyMakeupGenderSupported=1
+# beautyalgo manufactor: 0:arcsoft;1:truesight;2:other
+isBeautyManufactorAlgo=1
+isAIBeautySupported=1
+isPortraitStarModeSupported=1
+
+# enable MiAF ROI ID
+enableMiAFROIID = TRUE
+
+enableInSensorZoom=TRUE
+
+#cameraid:minFocalLength:maxFocalLenght  ...
+XiaomiCloseFocusSupported=0:1:2
+
+# enable BLTMDC
+enableBayerTMCStats=TRUE
+
+#switch for edof
+isdepthExpandSupported=TRUE
+
+# Mimotion
+isMiMotionSupported=TRUE
+
+# Camera Log
+enableTxtLogging=1
+offlineLogNumber=15
+offlineLoggerEnableBackupLog=FALSE
+logInfoMask=0x5009A
+logConfigMask=0x2
+CamxLogCoreCfg=0x80
+chiLogInfoMask=0x3FFF
+chiLogWarningMask=0x1
+enableCameraCoreDumpBinary=FALSE
+enableCameraCoreDumpText=FALSE
+raiserecoverysigabrt=TRUE
+
+#after sale log
+enableCustomLogging=1
+customLogNumber=10
+
+#switch mi3A
+MIAEClibName=com.xiaomi.stats.aec.so
+MIAFlibName=com.xiaomi.stats.af.so
+MIPDLibName=com.xiaomi.stats.pdlib.so
+MIAWBlibName=com.xiaomi.stats.awb.so
+#front cam use qcom3A
+isFrontQcom3A=TRUE
+
+# Enable 3A and metadata
+enable3ADebugData=FALSE
+enableTuningMetadata=FALSE
+enableDebugDataNewMemAllocation=FALSE
+enableCustomized3ADebugData=TRUE
+customizedDebugDataSizeAEC=50000
+customizedDebugDataSizeAWB=200000
+enablePostCustomized3ADebugData=TRUE
+customizedDebugDataSizeAF=80000
+customizedDebugDataSizeAFD=0
+
+# SAT
+isPhyicalMultiCameraSupported=TRUE
+multiCameraEnable=TRUE
+enableMFLOEMCustomization=TRUE
+enablePostZoomFOV=1
+maxDigitalZoom=20.0
+minDigitalZoomVideo=1.0
+maxDigitalZoomVideo=10.0
+# 720P@30 0x01 1080P@30 0x02 1080P@60 0x04 4K@30 0x08 4K@24 0x80
+videoSATSupportedRange=0x8F8F
+enablePreviewFusion=TRUE
+isSatDistinguishVideoMode=TRUE
+satDisableOisCenteringOn=TRUE
+satEnableNonCameraParameters=TRUE
+satFallbackSwitch=0x02
+disFbZoomRatio=0:0:0:0:0:0|0:0:0:0:0:0
+luxFbZoomRatio=0:0:2.0:20.1:0:0|0:0:2.0:15.0:0:0
+satFallbackT2W=0:0:400:370|0:0:400:350
+satFallbackDelta=10:0:0:0:0|5:0:0:0:0
+#fakeSAT
+isFakeSatSupported=1
+
+enableSatZoomingButton=TRUE
+
+# SAT zoom animation params
+isSwitchAnimationSupported=TRUE
+satZoomButton=1:2:3.2:5:10:20|1:2:3.2:5:10
+satZoomTime=570|600
+
+# SAT wait node done
+enableMCXPipelineFlushMask=0x0
+
+#SAT alwayson
+isAlwaysOnWide=TRUE
+
+#ZoomRatio to Start SR
+enableZoomRatioToStartSr=true
+zoomRatioToStartSr_Ultra=0.0
+zoomRatioToStartSr_Wide=1.4
+zoomRatioToStartSr_Tele=1.4
+zoomRatioToStartSr_Tele4x=1.4
+
+#Health Monitor
+enableHealthMonitor=FALSE
+
+#Enable GPU rotate
+enableGPURotation=TRUE
+
+# Use Wide as front camera when device folded
+enableCameraFoldSwitch=TRUE
+
+# Super Night
+#https://xiaomi.f.mioffice.cn/sheets/shtk4rNloLn27Kka49Pv4kfbadu?sheet=XTc0vN
+MIVISuperNightSupportMask=0x3C1F0F3F
+#SN fallback thresholds: 430
+MIVISuperNightTele2WideFallbackMask=0x01AE1
+#wide:251 uw:290 tele: 285
+SupernightSEManualEVMask=0x0300FBF1
+SupernightManualEVMask=0x0300FBF1
+SupernightSEManualEVMaskForTele=0x03011DF1
+SupernightManualEVMaskForTele=0x03011DF1
+SupernightSEManualEVMaskForUW=0x030122F1
+SupernightManualEVMaskForUW=0x030122F1
+UIRelatedMetas=xiaomi.supernight.checker|xiaomi.ai.asd.DepthExtend|xiaomi.ai.misd.NonSemanticScene|xiaomi.ai.asd.asdExifInfo
+enableSuperLowNightPreAEC=0x1
+EnableLowFpsForSATnNight=TRUE
+SNMoveExosureTimeThreshold=80
+SNMoveCheckThreshold=10
+
+#videonight,720 = 5, 1080 = 6, 4K = 8, 8K = 3001
+VideoNightConfigurations=6@24|8@24
+EnableVideoNightAlgoOutputSize = TRUE
+VideoNightAlgoOutputWidth =4096
+VideoNightAlgoOutputHeight =2304
+VideoNightSupportCMS=FALSE
+
+#Bokeh
+bokehRoleMaskSupported=0x2
+bokehPreviewSize=960x720|1280x720|1716x720|720x720
+bokehEnableReduceAuxInputSize=0
+bokehPreviewInputBufferAlignment=128
+bokehPreviewOutputBufferAlignment=128
+bokehDualAlgoPreviewDelay=1
+bokehEnableNodePublishStreamCrop=0
+isMDbokehsupported=3
+isBokehMfnrSupported=1
+bokehSlaveMfnrEnable=0
+enableRleaseCameraM2M=1
+bokehFallbackLuxThresholdVibrant=350:300|350:300|350:300
+bokehFallbackLuxThresholdAuthentic=350:300|350:300|350:300
+bokehRemosaicLuxThresholdVibrant=270:300|270:300|270:300
+bokehRemosaicLuxThresholdAuthentic=270:300|270:300|270:300
+isFrontBokehHDRsupported=1
+bokehHdrType=3
+bokehRawHdrNZSLAdrcLuxThreshold=370
+bokehZoomAbility=0x8000001
+stylizationType=0x6
+SDK_LOG_LEVEL=4
+
+#Enable motion capture
+#   bit[0]: 1 means it supports motion capture in capture mode.
+#           0 means not.
+#   bit[1]: 1 means it supports dedicated denoise algo under
+#             motion capture & capture mode.
+#           0 means not.
+#   bit[2]: 1 means it supports HDR under
+#             motion capture & capture mode.
+#           0 means not.
+#   bit[3]: 1 means replace SR with MFNR
+#           0 means not.
+#   bit[4]: 1 means it supports motion-burst-capture
+#           0 means not.
+#   bit[8]: 1 means it supports motion capture in portrait mode.
+#           0 means not.
+#   bit[9]: 1 means it supports dedicated denoise algo under
+#             motion capture & portrait mode.
+#           0 means not.
+#   bit[10]: 1 means it supports HDR under
+#             motion capture & portrait mode.
+#           0 means not.
+#   bit[11:12]: default on behavior bits
+#           b'00 means off by default.
+#           b'01 means it's enabled by default in non-banding env.
+#                User enables it manually in banding env via UI.
+#           b'10 means it's enabled by default in all env.
+#                User disables it manually in banding env via UI.
+#           b'11 reserve
+#   bit[13:31]: reserve
+enableMotionCapture=0x0919
+
+#PDAF config
+pdafHWEnable=FALSE
+disablePDAF=FALSE
+disableFocusIndication=TRUE
+
+#For warm up case
+ForceSendAlgoInitDAC=TRUE
+
+enableBrightnessReduce=TRUE
+
+#Enable ALS Light Info From Sensor
+enableALSLightSensor=TRUE
+
+#Enable earlyPCR
+numPCRsBeforeStreamOn=1
+
+# Enable quickcamera
+QuickCameraSupported=TRUE
+
+#Sensor mode select
+dualStyleOperationMode=9002|9000|9008|800A|9005|900B
+xiaomiMaxRAWSizes=2
+
+#OIS enable when zoom
+isTeleOisSupported=TRUE
+
+enableChiMetadataSigAbort=FALSE
+
+enableEarlyPipelineActivate=TRUE
+
+#dynamically switch qcompd & mipd
+dynamicPD=FALSE
+
+allDXGSensorMode=7|12|20|25|29
+
+# DMA Fence
+enableDMAFence=0
+
+boardTemperatureNode=0
+
+#early init wide module
+isEarlysettingsEnable=TRUE
+
+sensorModuleNumber=3
+EnableSensorProbeOptimization=TRUE
+SensorModuleRetryTimes=3
+
+shakingOptimization=1
+
+#Exit camera parklens
+xiaomiAFParklensAsync=TRUE
+
+enableSpectralSensor=TRUE
+
+# For CTS Reprocess Size
+minReprocessInputWidth=0x1FFF
+minReprocessInputHeight=0x1FFF
+
+#MPMSizeDiffAllowedToGroup
+MPMSizeDiffAllowedToGroupOverride=2000000
+
+# quickview
+enableCHIPartialData=1
+
+# dynamic thread number
+OperationMode2ThreadNum=1:4
+
+#Ultra Raw
+isUltraRawSupported=false
+
+#UltraRawFeatureMask
+#Bit[0]       - support adjust exposureTime and ISO
+#Bit[1]       - support add jpeg to dng
+UltraRawFeatureMask=0x2
+
+#HalBufferManager
+halBufferCacheMax=8
+
+AsyncCreateofflineFeature=true
+
+#Quick Preview Control
+#QuickPreviewMask:the number of frames output by realtimeMCX feature
+QuickPreviewMask=0x4
+
+#Enable APP gamma thresholds
+thresholds=4.0|0.975|-1.0|0.975|-1.0|0.676|-1.0|0.855|-1.0
+
+# Bit Mask for QuickShotFrameReUseMask Configure
+# Bit[0]     - Support MFNR in SAT Mode
+# Bit[1]     - Support SR in SAT Mode
+# Bit[2~31] - reserve
+QuickShotFrameReUseMask=0x3
+
+# buffer Prealloc
+extraBufferAlloc=8
+
+#flush time
+nodeResponseTime=200
+sessionResponseTimePadding=250
+sessionMaxFlushWaitTime=1000
+
+#The wait time(ms)of actuator enter power saving mode
+ActuatorPowersavingThreadTime=2000
+
+# Front RawHDR
+isZSLRawHdrSupported=FALSE
+
+# Enable leica style custom_awb2 trigger for tuning
+isLeicaTriggerNeeded=TRUE
+
+#wide Sharpness x 0.45 | ultra Sharpness x 0.45
+SharpnessCompensateRatio=0@0.4|2@0.5
+
+#xiaomi3AFeaturesMask
+xiaomi3AFeaturesMask=0x3
+
+# EnableRemapISO
+EnableRemapISO=TRUE
+
+#support customimagequality
+isCustomQualitySupported=TRUE
+
+#AWB gamma ratio
+customColortemperatureGainRatio = 1.3009:0.8175|1.2595:0.6979|1.2116:0.6560|1.2078:0.5735|0.7431:1.5397|0.7328:1.5669|0.6983:1.6324|0.6015:1.9720
+customColortuneGainRatio = 1.1799:1.3694|1.1989:1.4025|1.2142:1.4431|1.2322:1.5148|0.7511:0.8009|0.7913:0.8336|0.7561:0.7557|0.7501:0.6991
+
+#customimagequality lut config mask
+#Bit[0] - Tone use lut
+#Bit[1] - Saturation use lut
+XiaomiCIQLutConfigMask=0x3
+
+# debug only
+enableVIULLProcessing=TRUE
+
+#available front video max resolutions
+isFront4K60fpsSupport=TRUE
+availableFrontMaxResolutions=5@30|6@30|6@60|8@30|8@60
+
+# Dynamic Fps Support
+is30fpsDynamicSupported=TRUE
+is60fpsDynamicSupported=TRUE
+dynamicFpsSupported=1@30|2@30|4@30|1@60|2@60|4@60
+#isVideoHDRSupportSetFreq
+isVideoHDRSupportSetFreq=0
+
+#SHDR =1 ; MFHDR =2
+VideoHDRPreferredMode=2
+# 0x0001 rear default enable
+# 0x0010 front default enable
+# 0x0100 rear support flash
+# 0x1000 front support flash
+VideoHDRSupportFeature=5
+
+#SHDR Enable
+EnableSeamlessStgCapture=1
+
+#Video HDR Support Caps -- 1:REAR, 2:FRONT, 5:720P, 6:1080P, 8:4K
+VideoHdrConfigurations=1@8@24|1@5@30|1@6@30|1@8@30
+
+enableFDFullStreamDimension=FALSE
+
+#Update the calibration by dual-camera calibration parameters
+enableXiaomiCalibrationUpdate=TRUE
+
+# Video EIS
+iseispreviewSupported=TRUE
+#Res1@FPS1|Res2@FPS2 ...,5--720P,6--1080P,8--4K,3001--8K
+vsquality=5@30|6@30|6@60|8@30|8@60|3001@24
+isFrontVHdrSupported=TRUE
+EISv2DisableAccel=1
+EISv3DisableAccel=1
+EISv2DisableOIS=0
+EISv3DisableOIS=0
+EISV2For4k60Fps=TRUE
+
+# PreviewZoom EIS
+isPreviewZoomEISSupported=1
+isZoomEISPipSupported=1
+enableDMEbasedMCTF=1
+
+#For 3rdEISV2
+is3rdEISV2Enabled=TRUE
+
+#For MIS FOVC
+isActuatorNCSServiceEnable=TRUE
+
+#Enable sensor Hw sync triger OIS sync mode
+enableOISHwSyncMode=TRUE
+enableOISOptimization=TRUE
+OISMaxWaitingTime=0
+BokehSupportedOISMask=0x2
+oisSyncMode = 1
+isCompassCenterOnOIS=TRUE
+enableAPOISFlipOnMode=TRUE
+
+#Enable APOIS zoom mode
+OISZoomModeSwitch=TRUE
+OISZoomModeThreshold=2.0
+kXSavePosForOis=200
+kYSavePosForOis=200
+
+#QSEE Reconfig Count of HeartBeat
+reconnectCountOfHeartBeatMgr=150
+
+#enable EEPROM CheckSum
+enableStrictChecksum=FALSE
+enableEEPROMGloden=TRUE
+enableEEPROMBackup=TRUE
+
+enableHwBinary=TRUE
+
+#VSR
+enableVSR=0x2
+overrideEnableVSR=TRUE
+
+#front beauty Animation
+enableFaceAnimationFront=TRUE
+
+#HLG:100  HDR10:010  HDR10+:001  HLG|HDR10:110  HLG|HDR10+:101
+VideoHdrAvailableConfigurations=100:1080P@30|100:1080P@60|100:4K@24|100:4K@30|100:4K@60
+VideoHdrAvailableConfigurationsForFontCamera=100:1080P@30|100:4K@30
+
+#dobly vision patch ,Stop MDCV SEI messages
+EnableMdcvSeiMessage=1
+
+#DolbyHDREIS
+isDolbyHDREISSupported=TRUE
+
+# portrait repair
+#Bit[0] - UI SAT support default not support
+#Bit[1] - algo SAT support default on
+#Bit[2] - UI Bokeh support default not support
+#Bit[3] - algo Bokeh support default on
+#Bit[4] - UI SuperNight support default not support
+#Bit[5] - algo SuperNight support default on
+isPortraitRepairSupportMask=0x2e
+isLargeRamPortraitRepairSupportMask=0x2e
+
+#enable AICamera
+enableAI=1
+overrideAIStrengthControlFactor=2
+
+#Enable Touch to Track feature
+XiaomiTrackAFSupportedMask=3
+#Use the new coordinate system
+XiaomiTrackAFUseNewCoordinate=TRUE
+#Res1@FPS1|Res2@FPS2 ...,5--720P,6--1080P,8--4K
+XiaomiVideoTrackAFQuality=5@30|6@30|8@24|8@30
+
+#video dataspace=BT709
+overrideVideoDataspace=2
+
+# dynamic vc
+enableDynamicModeSwitchVCUpdate=FALSE
+
+#which Camera Supported SlowMotion
+#Bit[0]       - Wide
+#Bit[1]       - Front
+#Bit[2]       - Ultra wide
+#Bit[3]       - Tele 3x
+#Bit[4]       - Tele 5x
+whichCamSupportedSlowMotion=0xB
+
+#enableCinelook
+isCinelookSupported=TRUE
+#Cinelook,720 = 5, 1080 = 6, 4K = 8, 8K = 3001
+CinelookConfigurations=5@30|6@24|6@30|8@24|8@30
+
+#enablelogformat
+isVideoLogformatSupported=TRUE
+#support 10bit
+isVideoLogBitformatSupported=10
+
+#enablemimovie
+isVideoMimovieSupported=TRUE
+
+#enablelitemimovie
+isLiteMimovieSupported=TRUE
+
+#enable flicker sensor
+enableBackFlicker=1
+
+#Resort the sensor data
+enableResortSensorData=TRUE
+
+# Sensor mode select
+dcgSupportedCameraIDMask=1
+satOperationMode=9002|9008|800A|9004|900B|9007|900C|0|8019|9005|9206|8032|8004|8033|F010|900D|900E
+
+#BinningMode
+wideBinningModeSwitchThre=1:3.0:2.0:365:405|0:405:365:485:525
+wideBinningModeSwitchThre3Part=1:3.0:2.0|0:405:365
+wideDxgModeExptimeMin=21332
+
+isUseNewStyle=FALSE
+
+#override Flash Current
+overrideFlashTorchCurrent=130
+overrideFlashVideoLightCurrent=130
+overrideFlashSnapshotLightCurrent=400
+overrideFlashPreviewLightCurrent=130
+overrideTorchScanCurrent=130
+FlashTorchCurrentSwitch=TRUE
+isUseAppSoftLightMode=FALSE
+FlashTorchTemperatureLevels=1@40|2@60
+overrideFlashSnapshotLightDuration=5000
+
+isUnfoldSelfieSupported=TRUE
+
+#AIIE
+AIEnhancementVersion=2
+
+#Dual Camera SW Sync
+multiCameraSWFrameSyncInterval=5
+multiCameraHWSyncMask=0
+multiCameraFPSMatchMask=0x1
+multiCameraFrameSyncMask=0x1
+multiCameraExposureTimeMatch=TRUE
+#multiCameraDetectFrameSync=TRUE
+
+enableInternalKMDRecovery=TRUE
+
+#Front Edge Wide LDC
+isEdgeWideLDCSupported=TRUE
+
+#enable low battery reduces frame rate
+#only Video 60-->30
+enableBatteryStrategy=TRUE
+
+isFullScreenVideoSupported=TRUE
+
+#thermalcontroller
+enableVideoChatPowerSave=TRUE
+
+#enable3rdAppPowerSave
+enable3rdAppPowerSave=TRUE
+
+#MIUI ADD: Camera_CamSched
+#      bokeh    FHD60    4K60
+#0000 01        1        1
+enableMiCamSchedCaseMask=0x7
+
+#END Camera_CamSched
+LoadTuningDataManagerAsync=TRUE
+
+#disable IFEHangRegDump
+enableIFEHangRegDump=FALSE
+
+#disable singnal35
+enableSignal35Tombstone=FALSE
+
+enableOptimizeRearFlickerSensor=TRUE
+
+FilterVersion=3.002
+WatermarkVersion=3.006
+
