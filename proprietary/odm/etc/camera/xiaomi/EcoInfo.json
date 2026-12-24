@@ -1,0 +1,1024 @@
+{
+    "version": "4.0.1",
+    "cameraControllerInfo": {
+        "version": "4.0.1",
+        "cameraExposedRoleIdList": "20#60#61#0"
+    },
+    "miviPlatformInfo": {
+        "version": "4.0.1",
+        "modeList": [
+            {
+                "mode": "Normal",
+                "conflictFunctionList": [
+                    "HDR",
+                    "MFNR"
+                ],
+                "modeAbility": [
+                    {
+                        "roleName": "PhotoSat",
+                        "supportFunctionList": [
+                            "HDR",
+                            "MFNR",
+                            "Beauty",
+                            "Depurple"
+                        ],
+                        "supportSizeObject": {
+                            "preview": [
+                                {
+                                    "width": 1440,
+                                    "height": 1080
+                                },
+                                {
+                                    "width": 1920,
+                                    "height": 1080
+                                },
+                                {
+                                    "width": 2576,
+                                    "height": 1080
+                                }
+                            ],
+                            "capture": [
+                                {
+                                    "width": 4096,
+                                    "height": 3072
+                                },
+                                {
+                                    "width": 4096,
+                                    "height": 2304
+                                },
+                                {
+                                    "width": 4096,
+                                    "height": 1728
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "roleName": "Rear",
+                        "supportFunctionList": [],
+                        "supportSizeObject": {
+                            "preview": [
+                                {
+                                    "width": 1440,
+                                    "height": 1080
+                                },
+                                {
+                                    "width": 1920,
+                                    "height": 1080
+                                },
+                                {
+                                    "width": 2576,
+                                    "height": 1080
+                                }
+                            ],
+                            "capture": [
+                                {
+                                    "width": 4096,
+                                    "height": 3072
+                                },
+                                {
+                                    "width": 4096,
+                                    "height": 2304
+                                },
+                                {
+                                    "width": 4096,
+                                    "height": 1728
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "roleName": "Front",
+                        "supportFunctionList": [
+                            "HDR",
+                            "MFNR",
+                            "Beauty"
+                        ],
+                        "supportSizeObject": {
+                            "preview": [
+                                {
+                                    "width": 1440,
+                                    "height": 1080
+                                },
+                                {
+                                    "width": 1920,
+                                    "height": 1080
+                                },
+                                {
+                                    "width": 2576,
+                                    "height": 1080
+                                }
+                            ],
+                            "capture": [
+                                {
+                                    "width": 3264,
+                                    "height": 2448
+                                },
+                                {
+                                    "width": 3264,
+                                    "height": 1836
+                                },
+                                {
+                                    "width": 3264,
+                                    "height": 1368
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "roleName": "Tele",
+                        "supportFunctionList": [],
+                        "supportSizeObject": {
+                            "preview": [
+                                {
+                                    "width": 1440,
+                                    "height": 1080
+                                },
+                                {
+                                    "width": 1920,
+                                    "height": 1080
+                                },
+                                {
+                                    "width": 2576,
+                                    "height": 1080
+                                }
+                            ],
+                            "capture": [
+                                {
+                                    "width": 4096,
+                                    "height": 3072
+                                },
+                                {
+                                    "width": 4096,
+                                    "height": 2304
+                                },
+                                {
+                                    "width": 4096,
+                                    "height": 1728
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            {
+                "mode": "SuperNight",
+                "modeAbility": [
+                    {
+                        "roleName": "Front",
+                        "supportFunctionList": [
+                            "Beauty",
+                            "SuperNight"
+                        ],
+                        "supportSizeObject": {
+                            "preview": [
+                                {
+                                    "width": 1440,
+                                    "height": 1080
+                                },
+                                {
+                                    "width": 1920,
+                                    "height": 1080
+                                },
+                                {
+                                    "width": 2576,
+                                    "height": 1080
+                                }
+                            ],
+                            "capture": [
+                                {
+                                    "width": 3264,
+                                    "height": 2448
+                                },
+                                {
+                                    "width": 3264,
+                                    "height": 1836
+                                },
+                                {
+                                    "width": 3264,
+                                    "height": 1368
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "roleName": "Rear",
+                        "supportFunctionList": [
+                            "SuperNight"
+                        ],
+                        "supportSizeObject": {
+                            "preview": [
+                                {
+                                    "width": 1440,
+                                    "height": 1080
+                                },
+                                {
+                                    "width": 1920,
+                                    "height": 1080
+                                },
+                                {
+                                    "width": 2576,
+                                    "height": 1080
+                                }
+                            ],
+                            "capture": [
+                                {
+                                    "height": 3072,
+                                    "width": 4096
+                                },
+                                {
+                                    "width": 4096,
+                                    "height": 2304
+                                },
+                                {
+                                    "width": 4096,
+                                    "height": 1728
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "roleName": "Tele",
+                        "supportFunctionList": [
+                            "SuperNight"
+                        ],
+                        "supportSizeObject": {
+                            "preview": [
+                                {
+                                    "width": 1440,
+                                    "height": 1080
+                                },
+                                {
+                                    "width": 1920,
+                                    "height": 1080
+                                },
+                                {
+                                    "width": 2576,
+                                    "height": 1080
+                                }
+                            ],
+                            "capture": [
+                                {
+                                    "width": 4096,
+                                    "height": 3072
+                                },
+                                {
+                                    "width": 4096,
+                                    "height": 2304
+                                },
+                                {
+                                    "width": 4096,
+                                    "height": 1728
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            {
+                "mode": "AntiShake",
+                "modeAbility": [
+                    {
+                        "roleName": "PhotoSat",
+                        "supportFunctionList": [
+                            "AntiShake"
+                        ],
+                        "supportSizeObject": {
+                            "preview": [
+                                {
+                                    "width": 1920,
+                                    "height": 1080
+                                },
+                                {
+                                    "width": 1280,
+                                    "height": 720
+                                }
+                            ],
+                            "capture": [
+                                {
+                                    "width": 1920,
+                                    "height": 1080
+                                },
+                                {
+                                    "width": 1280,
+                                    "height": 720
+                                }
+                            ],
+                            "video": [
+                                {
+                                    "width": 1920,
+                                    "height": 1080
+                                },
+                                {
+                                    "width": 1280,
+                                    "height": 720
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            {
+                "mode": "AntiShakeV3",
+                "modeAbility": [
+                    {
+                        "roleName": "PhotoSat",
+                        "supportFunctionList": [
+                            "AntiShakeV3"
+                        ],
+                        "supportSizeObject": {
+                            "preview": [
+                                {
+                                    "width": 1920,
+                                    "height": 1080
+                                },
+                                {
+                                    "width": 1280,
+                                    "height": 720
+                                }
+                            ],
+                            "capture": [
+                                {
+                                    "width": 1920,
+                                    "height": 1080
+                                },
+                                {
+                                    "width": 1280,
+                                    "height": 720
+                                }
+                            ],
+                            "video": [
+                                {
+                                    "width": 1920,
+                                    "height": 1080
+                                },
+                                {
+                                    "width": 1280,
+                                    "height": 720
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            {
+                "mode": "VideoSuperNight",
+                "modeAbility": [
+                    {
+                        "roleName": "Rear",
+                        "supportFunctionList": [
+                            "VideoSuperNight"
+                        ],
+                        "supportSizeObject": {
+                            "preview": [
+                                {
+                                    "width": 1920,
+                                    "height": 1080
+                                }
+                            ],
+                            "capture": [
+                                {
+                                    "width": 1920,
+                                    "height": 1080
+                                }
+                            ],
+                            "video": [
+                                {
+                                    "width": 1920,
+                                    "height": 1080
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            {
+                "mode": "VideoHDR",
+                "modeAbility": [
+                    {
+                        "roleName": "PhotoSat",
+                        "supportFunctionList": [
+                            "VideoHDR"
+                        ],
+                        "supportSizeObject": {
+                            "preview": [
+                                {
+                                    "width": 1280,
+                                    "height": 720
+                                },
+                                {
+                                    "width": 1920,
+                                    "height": 1080
+                                }
+                            ],
+                            "capture": [
+                                {
+                                    "width": 1280,
+                                    "height": 720
+                                },
+                                {
+                                    "width": 1920,
+                                    "height": 1080
+                                }
+                            ],
+                            "video": [
+                                {
+                                    "width": 1280,
+                                    "height": 720
+                                },
+                                {
+                                    "width": 1920,
+                                    "height": 1080
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            {
+                "mode": "Bokeh",
+                "modeAbility": [
+                    {
+                        "roleName": "Bokeh",
+                        "supportFunctionList": [
+                            "HDR",
+                            "Beauty",
+                            "BokehRear"
+                        ],
+                        "supportSizeObject": {
+                            "preview": [
+                                {
+                                    "width": 960,
+                                    "height": 720
+                                },
+                                {
+                                    "width": 1280,
+                                    "height": 720
+                                },
+                                {
+                                    "width": 1716,
+                                    "height": 720
+                                }
+                            ],
+                            "capture": [
+                                {
+                                    "width": 4096,
+                                    "height": 3072
+                                },
+                                {
+                                    "width": 4096,
+                                    "height": 2304
+                                },
+                                {
+                                    "width": 4096,
+                                    "height": 1728
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "roleName": "Front",
+                        "supportFunctionList": [
+                            "HDR",
+                            "Beauty",
+                            "BokehFront"
+                        ],
+                        "supportSizeObject": {
+                            "preview": [
+                                {
+                                    "width": 1440,
+                                    "height": 1080
+                                },
+                                {
+                                    "width": 1920,
+                                    "height": 1080
+                                },
+                                {
+                                    "width": 2576,
+                                    "height": 1080
+                                }
+                            ],
+                            "capture": [
+                                {
+                                    "width": 3264,
+                                    "height": 2448
+                                },
+                                {
+                                    "width": 3264,
+                                    "height": 1836
+                                },
+                                {
+                                    "width": 3264,
+                                    "height": 1368
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            {
+                "mode": "Bokeh2x",
+                "modeAbility": [
+                    {
+                        "roleName": "Bokeh",
+                        "supportFunctionList": [
+                            "HDR",
+                            "Beauty",
+                            "BokehRear"
+                        ],
+                        "supportSizeObject": {
+                            "preview": [
+                                {
+                                    "width": 960,
+                                    "height": 720
+                                },
+                                {
+                                    "width": 1280,
+                                    "height": 720
+                                },
+                                {
+                                    "width": 1716,
+                                    "height": 720
+                                }
+                            ],
+                            "capture": [
+                                {
+                                    "width": 4096,
+                                    "height": 3072
+                                },
+                                {
+                                    "width": 4096,
+                                    "height": 2304
+                                },
+                                {
+                                    "width": 4096,
+                                    "height": 1728
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            {
+                "mode": "VideoNormal",
+                "modeAbility": [
+                    {
+                        "roleName": "PhotoSat",
+                        "supportFunctionList": [
+                            "Beauty"
+                        ],
+                        "supportSizeObject": {
+                            "preview": [
+                                {
+                                    "width": 1280,
+                                    "height": 720
+                                }
+                            ],
+                            "capture": [
+                                {
+                                    "width": 1280,
+                                    "height": 720
+                                }
+                            ],
+                            "video": [
+                                {
+                                    "width": 1280,
+                                    "height": 720
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "roleName": "Rear",
+                        "supportFunctionList": [
+                            "VideoBokehRear"
+                        ],
+                        "supportSizeObject": {
+                            "preview": [
+                                {
+                                    "width": 1280,
+                                    "height": 720
+                                }
+                            ],
+                            "capture": [
+                                {
+                                    "width": 1280,
+                                    "height": 720
+                                }
+                            ],
+                            "video": [
+                                {
+                                    "width": 1280,
+                                    "height": 720
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "roleName": "Front",
+                        "supportFunctionList": [
+                            "VideoBokehFront",
+                            "Beauty"
+                        ],
+                        "supportSizeObject": {
+                            "preview": [
+                                {
+                                    "width": 1280,
+                                    "height": 720
+                                }
+                            ],
+                            "capture": [
+                                {
+                                    "width": 1280,
+                                    "height": 720
+                                }
+                            ],
+                            "video": [
+                                {
+                                    "width": 1280,
+                                    "height": 720
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        ]
+    },
+    "miviAppWhiteList": {
+        "version": "4.0.1",
+        "packageNames": [
+            {
+                "packageName": "com.xiaomi.camera.sample",
+                "exceptModeList": [
+                    {
+                        "mode": "Normal",
+                        "modeAbility": [
+                            {
+                                "roleName": "Front",
+                                "functionList": [
+                                    "Beauty"
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "packageName": "com.xiaomi.camera.mivi"
+            },
+            {
+                "packageName": "com.milink.service"
+            }
+        ]
+    },
+    "cameraExtension": {
+        "version": "4.0.1",
+        "platformInfo": {
+            "modeList": [
+                {
+                    "mode": ["Night"],
+                    "modeAbility": [
+                        {
+                            "roleName": "Front",
+                            "supportSizeObject": {
+                                "preview": [
+                                    {
+                                        "width": 1440,
+                                        "height": 1080
+                                    },
+                                    {
+                                        "width": 1920,
+                                        "height": 1080
+                                    },
+                                    {
+                                        "width": 2576,
+                                        "height": 1080
+                                    }
+                                ],
+                                "captureYuv": [
+                                    {
+                                        "width": 3264,
+                                        "height": 2448,
+                                        "shotTimeMax": 30
+                                    },
+                                    {
+                                        "width": 3264,
+                                        "height": 1836,
+                                        "shotTimeMax": 30
+                                    },
+                                    {
+                                        "width": 3264,
+                                        "height": 1368,
+                                        "shotTimeMax": 30
+                                    },
+                                    {
+                                        "width": 1440,
+                                        "height": 1080,
+                                        "shotTimeMax": 30
+                                    },
+                                    {
+                                        "width": 1920,
+                                        "height": 1080,
+                                        "shotTimeMax": 30
+                                    },
+                                    {
+                                        "width": 2440,
+                                        "height": 1080,
+                                        "shotTimeMax": 30
+                                    }
+                                ],
+                                "capture": [
+                                    {
+                                        "width": 3264,
+                                        "height": 2448,
+                                        "shotTimeMax": 30
+                                    },
+                                    {
+                                        "width": 3264,
+                                        "height": 1836,
+                                        "shotTimeMax": 30
+                                    },
+                                    {
+                                        "width": 3264,
+                                        "height": 1368,
+                                        "shotTimeMax": 30
+                                    },
+                                    {
+                                        "width": 1440,
+                                        "height": 1080,
+                                        "shotTimeMax": 30
+                                    },
+                                    {
+                                        "width": 1920,
+                                        "height": 1080,
+                                        "shotTimeMax": 30
+                                    },
+                                    {
+                                        "width": 2440,
+                                        "height": 1080,
+                                        "shotTimeMax": 30
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "roleName": "Rear",
+                            "supportSizeObject": {
+                                "preview": [
+                                    {
+                                        "width": 1440,
+                                        "height": 1080
+                                    },
+                                    {
+                                        "width": 1920,
+                                        "height": 1080
+                                    },
+                                    {
+                                        "width": 2576,
+                                        "height": 1080
+                                    }
+                                ],
+                                "captureYuv": [
+                                    {
+                                        "width": 4096,
+                                        "height": 3072,
+                                        "shotTimeMax": 50
+                                    },
+                                    {
+                                        "width": 4096,
+                                        "height": 2304,
+                                        "shotTimeMax": 50
+                                    },
+                                    {
+                                        "width": 4096,
+                                        "height": 1728,
+                                        "shotTimeMax": 50
+                                    },
+                                    {
+                                        "width": 1440,
+                                        "height": 1080,
+                                        "shotTimeMax": 30
+                                    },
+                                    {
+                                        "width": 1920,
+                                        "height": 1080,
+                                        "shotTimeMax": 30
+                                    },
+                                    {
+                                        "width": 2440,
+                                        "height": 1080,
+                                        "shotTimeMax": 30
+                                    }
+                                ],
+                                "capture": [
+                                    {
+                                        "width": 4096,
+                                        "height": 3072,
+                                        "shotTimeMax": 50
+                                    },
+                                    {
+                                        "width": 4096,
+                                        "height": 2304,
+                                        "shotTimeMax": 50
+                                    },
+                                    {
+                                        "width": 4096,
+                                        "height": 1728,
+                                        "shotTimeMax": 50
+                                    },
+                                    {
+                                        "width": 1440,
+                                        "height": 1080,
+                                        "shotTimeMax": 30
+                                    },
+                                    {
+                                        "width": 1920,
+                                        "height": 1080,
+                                        "shotTimeMax": 30
+                                    },
+                                    {
+                                        "width": 2440,
+                                        "height": 1080,
+                                        "shotTimeMax": 30
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "mode": ["Bokeh"],
+                    "modeAbility": [
+                        {
+                            "roleName": "Rear",
+                            "supportSizeObject": {
+                                "preview": [
+                                    {
+                                        "width": 960,
+                                        "height": 720
+                                    },
+                                    {
+                                        "width": 1280,
+                                        "height": 720
+                                    },
+                                    {
+                                        "width": 1716,
+                                        "height": 720
+                                    }
+                                ],
+                                "captureYuv": [
+                                    {
+                                        "width": 4096,
+                                        "height": 3072,
+                                        "shotTimeMax": 50
+                                    },
+                                    {
+                                        "width": 4096,
+                                        "height": 2304,
+                                        "shotTimeMax": 50
+                                    },
+                                    {
+                                        "width": 4096,
+                                        "height": 1728,
+                                        "shotTimeMax": 50
+                                    },
+                                    {
+                                        "width": 1440,
+                                        "height": 1080,
+                                        "shotTimeMax": 30
+                                    },
+                                    {
+                                        "width": 1920,
+                                        "height": 1080,
+                                        "shotTimeMax": 30
+                                    },
+                                    {
+                                        "width": 2440,
+                                        "height": 1080,
+                                        "shotTimeMax": 30
+                                    }
+                                ],
+                                "capture": [
+                                    {
+                                        "width": 4096,
+                                        "height": 3072,
+                                        "shotTimeMax": 50
+                                    },
+                                    {
+                                        "width": 4096,
+                                        "height": 2304,
+                                        "shotTimeMax": 50
+                                    },
+                                    {
+                                        "width": 4096,
+                                        "height": 1728,
+                                        "shotTimeMax": 50
+                                    },
+                                    {
+                                        "width": 1440,
+                                        "height": 1080,
+                                        "shotTimeMax": 30
+                                    },
+                                    {
+                                        "width": 1920,
+                                        "height": 1080,
+                                        "shotTimeMax": 30
+                                    },
+                                    {
+                                        "width": 2440,
+                                        "height": 1080,
+                                        "shotTimeMax": 30
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "roleName": "Front",
+                            "supportSizeObject": {
+                                "preview": [
+                                    {
+                                        "width": 1440,
+                                        "height": 1080
+                                    },
+                                    {
+                                        "width": 1920,
+                                        "height": 1080
+                                    },
+                                    {
+                                        "width": 2576,
+                                        "height": 1080
+                                    }
+                                ],
+                                "captureYuv": [
+                                    {
+                                        "width": 3264,
+                                        "height": 2448,
+                                        "shotTimeMax": 30
+                                    },
+                                    {
+                                        "width": 3264,
+                                        "height": 1836,
+                                        "shotTimeMax": 30
+                                    },
+                                    {
+                                        "width": 3264,
+                                        "height": 1368,
+                                        "shotTimeMax": 30
+                                    },
+                                    {
+                                        "width": 1440,
+                                        "height": 1080,
+                                        "shotTimeMax": 30
+                                    },
+                                    {
+                                        "width": 1920,
+                                        "height": 1080,
+                                        "shotTimeMax": 30
+                                    },
+                                    {
+                                        "width": 2440,
+                                        "height": 1080,
+                                        "shotTimeMax": 30
+                                    }
+                                ],
+                                "capture": [
+                                    {
+                                        "width": 3264,
+                                        "height": 2448,
+                                        "shotTimeMax": 30
+                                    },
+                                    {
+                                        "width": 3264,
+                                        "height": 1836,
+                                        "shotTimeMax": 30
+                                    },
+                                    {
+                                        "width": 3264,
+                                        "height": 1368,
+                                        "shotTimeMax": 30
+                                    },
+                                    {
+                                        "width": 1440,
+                                        "height": 1080,
+                                        "shotTimeMax": 30
+                                    },
+                                    {
+                                        "width": 1920,
+                                        "height": 1080,
+                                        "shotTimeMax": 30
+                                    },
+                                    {
+                                        "width": 2440,
+                                        "height": 1080,
+                                        "shotTimeMax": 30
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

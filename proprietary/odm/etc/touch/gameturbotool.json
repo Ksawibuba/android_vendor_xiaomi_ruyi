@@ -1,0 +1,20 @@
+{
+    "name":"SMotion",
+    "version":"1.0",
+    "product":"ruyi",
+
+    "SUPER CHIP": {
+        "MODE":10002,
+        "DEFAULT":true,
+        "APP":[
+        ]
+    },
+
+    "SUPER ALGO": {
+        "MODE":10003,
+        "DEFAULT":true,
+        "APP":[
+        ]
+    }
+}
+

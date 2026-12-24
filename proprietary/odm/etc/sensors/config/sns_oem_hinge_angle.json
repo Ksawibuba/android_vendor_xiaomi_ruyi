@@ -1,0 +1,34 @@
+{
+  "config":
+  {
+    "hw_platform": ["QRD", "MTP", "Dragon", "Surf"],
+    "soc_id": ["519", "536", "577", "557"]
+  },
+  "sns_oem_hinge_angle": {
+    "owner": "sns_oem_hinge_angle",
+    ".orient1":{
+      "owner": "sns_oem_hinge_angle",
+      "x":{ "type": "str", "ver": "1",
+        "data": "+y"
+      },
+      "y":{ "type": "str", "ver": "1",
+        "data": "+x"
+      },
+      "z":{ "type": "str", "ver": "1",
+        "data": "-z"
+      }
+    },
+    ".orient2":{
+      "owner": "sns_oem_hinge_angle",
+      "x":{ "type": "str", "ver": "1",
+        "data": "+y"
+      },
+      "y":{ "type": "str", "ver": "2",
+        "data": "-x"
+      },
+      "z":{ "type": "str", "ver": "2",
+        "data": "+z"
+      }
+    }
+  }
+}

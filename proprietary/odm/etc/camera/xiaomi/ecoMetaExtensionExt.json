@@ -1,0 +1,230 @@
+/*
+说明：
+    ecoMetaExtension.json 的附加文件，不同项目需要不同配置的，放在这里，相同Signature同版本的选项会合并
+*/
+[
+    {
+        "Signature":"ExtensionBokehRearNormal",
+        "Target":{
+            "Meta": [
+                {
+                    "CamOpt" : "Characteristics",
+                    "Name": "xiaomi.camera.bokehinfo.masterCameraId1X",
+                    "Value": "2",
+                    "Type" : "Byte"
+                } , {
+                    "CamOpt" : "Characteristics",
+                    "Name": "xiaomi.camera.bokehinfo.slaveCameraId1X",
+                    "Value": "3",
+                    "Type" : "Byte"
+                } , {
+                    "CamOpt" : "Characteristics",
+                    "Name": "xiaomi.camera.bokehinfo.masterOptimalSize1X",
+                    "Value": ["4096","3072","4096","2304","4096","1728"],
+                    "Size": 6,
+                    "Type" : "Int"
+                } , {
+                    "CamOpt" : "Characteristics",
+                    "Name": "xiaomi.camera.bokehinfo.slaveOptimalSize1X",
+                    "Value": ["2880", "2160", "2880", "1620", "2880", "1200"],
+                    "Size": 6,
+                    "Type" : "Int"
+                } , {
+                    "CamOpt" : "Characteristics",
+                    "Name": "xiaomi.camera.bokehinfo.masterOptimalRawSize1X",
+                    "Value": ["4096","3072","4096","3072","4096","3072"],
+                    "Size": 6,
+                    "Type" : "Int"
+                } , {
+                    "CamOpt" : "Characteristics",
+                    "Name": "xiaomi.camera.bokehinfo.slaveOptimalRawSize1X",
+                    "Value": ["2880", "2160","2880", "2160","2880", "2160"],
+                    "Size": 6,
+                    "Type" : "Int"
+                },
+                {
+                    "CamOpt" : "Characteristics",
+                    "Name": "xiaomi.camera.bokehinfo.MDEvList",
+                    "Value": ["0","-12"],
+                    "Size": 2,
+                    "Type" : "Int"
+                }
+            ]
+        }
+    },
+    {
+        "Signature":"SATZoomRange",//set satZoomRatioRange static meta by sdk
+        "Source":{
+            "CameraRoleId": 60 // RoleIdRearSat
+        },
+        "Target":{
+            "Meta": [
+                {
+                    "CamOpt" : "Characteristics",
+                    "Name": "com.xiaomi.algo.satZoomRatioRange",//miui disuse this tag but sdk use
+                    "Value": ["1.0","20.0"],//0.6:ultra min zoom ratio,70.0:tele max zoom ratio
+                    "Size": 2,
+                    "Type" : "Float"
+                }
+            ]
+        }
+    },
+    {
+        "Signature":"_isSelfieFolded",
+        "IsPublish": false,
+        "Source":{
+            "Meta": [
+                {
+                    "Name":"com.xiaomi.sessionparams.selfieUnfold",
+                    "Value": "1",
+                    "Type" : "Int"
+                }
+            ]
+        }
+    },
+    {
+        "Signature":"_ThirdPartyNormalFolded",
+        "IsPublish": false,
+        "Target":{
+            "CameraRoleId": 0,
+            "Meta": [
+                {
+                    "Name" :"com.xiaomi.sessionparams.operation",
+                    "Value": "0",
+                    "Type" : "Int"
+                }
+            ]
+        }
+    },
+    {
+        "Signature":"_NormalPreviewFPSFolded",
+        "IsPublish": false,
+        "Target":{
+            "Meta": [
+                {
+                    "CamOpt":["Config", "Preview"],
+                    "Name":"android.control.aeTargetFpsRange",
+                    "Value":["14","30"],
+                    "Size":2,
+                    "Type":"Int",
+                    "MetaOpt":"TgtSet"
+                }
+            ]
+        }
+    },
+    {
+        "Signature":"_VideoPreviewFPSFolded",
+        "IsPublish": false,
+        "Target":{
+            "Meta": [
+                {
+                    "CamOpt":["Config", "Preview"],
+                    "Name":"android.control.aeTargetFpsRange",
+                    "Value":["24","30"],
+                    "Size":2,
+                    "Type":"Int",
+                    "MetaOpt":"TgtSet"
+                }
+            ]
+        }
+    },
+    {
+        "Signature":"FuncNightFolded",
+        "Parents":["_isSelfieFolded","_ThirdPartyNormalFolded"],
+        "Source":{
+            "SdkOpMode": "0xff0c" //StreamConfigModeEcoEngineSuperNight
+        }
+    },
+    {
+        "Signature":"FuncBokehFolded",
+        "Parents":["_isSelfieFolded","_ThirdPartyNormalFolded","_NormalPreviewFPSFolded"],
+        "Source":{
+            "SdkOpMode": "0xff12" // StreamConfigModeEcoEngineBokeh1X
+        }
+    },
+    {
+        "Signature":"FuncBokeh2xFolded",
+        "Parents":["_isSelfieFolded","_ThirdPartyNormalFolded","_NormalPreviewFPSFolded"],
+        "Source":{
+            "SdkOpMode": "0xff15" // StreamConfigModeEcoEngineBokeh2X
+        }
+    },
+    {
+        "Signature":"FuncAutoFolded",
+        "Parents":["_isSelfieFolded","_ThirdPartyNormalFolded"],
+        "Source":{
+            "SdkOpMode": "0xff0a" // StreamConfigModeEcoEngineNormal
+        }
+    },
+    {
+        "Signature":"VideoNightFolded",
+        "Parents":["_isSelfieFolded"],
+        "Source":{
+            "SdkOpMode": "0xff11" // StreamConfigModeEcoEngineVideoSuperNight
+        },
+        "Target":{
+            "CameraRoleId": 0,
+            "Meta":
+            [
+                {
+                    "Name": "com.xiaomi.sessionparams.operation",
+                    "Value": ["65302"]
+                }
+            ]
+        }
+    },
+    {
+        "Signature":"VideoNormalFolded",
+        "Parents":["_isSelfieFolded"],
+        "Source":{
+            "SdkOpMode": "0xff13" // StreamConfigModeEcoEngineVideoNormal
+        },
+        "Target":{
+            "CameraRoleId": 0,
+            "Meta":
+            [
+                {
+                    "Name": "com.xiaomi.sessionparams.operation",
+                    "Value": ["65293"]
+                }
+            ]
+        }
+    },
+    {
+        "Signature":"VideoHDRFolded",
+        "Parents":["_isSelfieFolded"],
+        "Source":{
+            "SdkOpMode": "0xff10" // StreamConfigModeEcoEngineVideoHDR
+        },
+        "Target":{
+            "CameraRoleId": 0,
+            "Meta":
+            [
+                {
+                    "Name": "com.xiaomi.sessionparams.operation",
+                    "Value": ["65293"]
+                }
+            ]
+        }
+    },
+    {
+        "Signature":"SdkVideoFolded",
+        "Parents":["_isSelfieFolded","_VideoPreviewFPSFolded"],
+        "Source":{
+            "SdkOpMode": "0xff0d" // StreamConfigModeEcoEngineAntiShakeV2
+        },
+        "Target":{
+            "CameraRoleId": 0
+        }
+    },
+    {
+        "Signature":"SdkVideoEISV3Folded",
+        "Parents":["_isSelfieFolded","_VideoPreviewFPSFolded"],
+        "Source":{
+            "SdkOpMode": "0xff16" // StreamConfigModeEcoEngineAntiShakeV3
+        },
+        "Target":{
+            "CameraRoleId": 0
+        }
+    }
+]
