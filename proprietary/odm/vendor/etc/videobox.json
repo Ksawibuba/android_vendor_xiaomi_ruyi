@@ -1,0 +1,37 @@
+{
+    "version": "2.1",
+    "VppWhiteListAIE": [
+        "com.miui.gallery",
+        "com.miui.video",
+        "com.qiyi.video",
+        "air.tv.douyu.android",
+        "com.tencent.qqlive",
+        "com.duowan.kiwi",
+        "com.youku.phone",
+        "tv.danmaku.bili",
+        "com.mxtech.videoplayer.ad",
+        "com.miui.videoplayer",
+        "org.videolan.vlc",
+        "com.gallery.player",
+        "com.miui.mediaviewer",
+        "tv.danmaku.bilibilihd",
+        "com.hunantv.imgo.activity"
+    ],
+    "VppWhiteListFRC": [
+        "com.miui.gallery",
+        "com.miui.video",
+        "com.qiyi.video",
+        "air.tv.douyu.android",
+        "com.youku.phone",
+        "tv.danmaku.bili",
+        "com.mxtech.videoplayer.ad",
+        "com.miui.videoplayer",
+        "org.videolan.vlc",
+        "com.gallery.player",
+        "com.miui.mediaviewer",
+        "com.tencent.qqlive",
+        "tv.danmaku.bilibilihd",
+        "com.hunantv.imgo.activity"
+    ],
+    "VppWhiteListAIS": []
+}
