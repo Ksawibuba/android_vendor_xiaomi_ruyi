@@ -1,0 +1,17 @@
+{
+	"##":"莱卡经典",
+	"Type":"Effect",
+	"TrueSight":
+	[
+		{
+            "ConfigurePath": "Effects/7_ModeSsProtogenicClassical/effect_preview.json",
+            "Index": 0,
+            "Mode":"Preview"
+        },
+        {
+            "ConfigurePath": "Effects/7_ModeSsProtogenicClassical/effect_capture.json",
+            "Index": 1,
+            "Mode":"Capture"
+        }
+	]
+}
